@@ -1,0 +1,7792 @@
+{
+  "metadata": {
+    "totalDays": 209,
+    "dateRange": {
+      "start": "2025-01-30",
+      "end": "2025-12-11"
+    },
+    "processedAt": "2025-12-11T21:23:55.413Z"
+  },
+  "days": [
+    {
+      "date": "2025-01-30",
+      "projects": {
+        "vscode-simple-tracker": {
+          "seconds": 2700.3050000000017,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0,
+          "updated": {
+            "first": "2025-01-30T20:45:32.412Z",
+            "last": "2025-01-30T21:03:02.530Z"
+          }
+        },
+        "rpgle-trainer": {
+          "seconds": 12734.944000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle-ai": {
+          "seconds": 9273.228,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "builder": {
+          "seconds": 11331.432000000024,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 11,
+        ".ts": 54,
+        "": 2
+      },
+      "updated": {
+        "first": "2025-01-30T21:03:31.761Z",
+        "last": "2025-01-30T21:06:46.464Z"
+      }
+    },
+    {
+      "date": "2025-01-31",
+      "projects": {
+        "builder": {
+          "seconds": 3330.278000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-db2i": {
+          "seconds": 52058.76599999994,
+          "branches": [
+            "main",
+            "pr/chrjorgensen/326"
+          ],
+          "tasks": 2,
+          "debugs": 14
+        }
+      },
+      "saves": {
+        ".ts": 11,
+        ".json": 4
+      },
+      "updated": {
+        "first": "2025-01-31T13:19:37.502Z",
+        "last": "2025-02-01T04:44:27.549Z"
+      }
+    },
+    {
+      "date": "2025-02-03",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 40584.14300000002,
+          "branches": [
+            "master",
+            "feature/connection_spinup"
+          ],
+          "tasks": 5,
+          "debugs": 175
+        },
+        "vscode-db2i": {
+          "seconds": 210.051,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 106
+      },
+      "updated": {
+        "first": "2025-02-03T15:54:07.349Z",
+        "last": "2025-02-04T04:57:05.784Z"
+      }
+    },
+    {
+      "date": "2025-02-04",
+      "projects": {
+        "vscode-rpgle-ai": {
+          "seconds": 2335.5229999999997,
+          "branches": [
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 30
+        },
+        "vscode-ibmi": {
+          "seconds": 1980.2250000000001,
+          "branches": [
+            "feature/connection_spinup"
+          ],
+          "tasks": 0,
+          "debugs": 18
+        },
+        "vscode-db2i": {
+          "seconds": 1950.351,
+          "branches": [
+            "main",
+            "feature/peek"
+          ],
+          "tasks": 7,
+          "debugs": 34
+        }
+      },
+      "saves": {
+        ".ts": 49,
+        ".json": 5,
+        ".yaml": 2
+      },
+      "updated": {
+        "first": "2025-02-04T13:42:08.685Z",
+        "last": "2025-02-05T03:54:37.309Z"
+      }
+    },
+    {
+      "date": "2025-02-05",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 2965.1390000000006,
+          "branches": [
+            "main"
+          ],
+          "tasks": 3,
+          "debugs": 16
+        },
+        "vscode-ibmi": {
+          "seconds": 19298.01400000002,
+          "branches": [
+            "master",
+            "feature/multiple_connections"
+          ],
+          "tasks": 3,
+          "debugs": 108
+        }
+      },
+      "saves": {
+        ".ts": 163,
+        ".json": 4
+      },
+      "updated": {
+        "first": "2025-02-05T13:14:46.687Z",
+        "last": "2025-02-05T21:58:44.175Z"
+      }
+    },
+    {
+      "date": "2025-02-06",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 270.033,
+          "branches": [
+            "main"
+          ],
+          "tasks": 1,
+          "debugs": 6
+        },
+        "vscode-rpgle-ai": {
+          "seconds": 13470.931000000013,
+          "branches": [
+            "main"
+          ],
+          "tasks": 17,
+          "debugs": 118
+        },
+        "vscode-ibmi": {
+          "seconds": 6420.522000000003,
+          "branches": [
+            "feature/multiple_connections"
+          ],
+          "tasks": 1,
+          "debugs": 32
+        }
+      },
+      "saves": {
+        ".ts": 297,
+        ".json": 5
+      },
+      "updated": {
+        "first": "2025-02-06T13:53:23.069Z",
+        "last": "2025-02-07T04:53:56.841Z"
+      }
+    },
+    {
+      "date": "2025-02-07",
+      "projects": {
+        "vscode-rpgle-ai": {
+          "seconds": 47200.607000000025,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 59
+      },
+      "updated": {
+        "first": "2025-02-07T15:28:51.649Z",
+        "last": "2025-02-08T04:47:35.563Z"
+      }
+    },
+    {
+      "date": "2025-02-10",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 12769.475000000006,
+          "branches": [
+            "feature/user_asp"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "builder": {
+          "seconds": 32103.570999999996,
+          "branches": [
+            "main",
+            "feature/candidates"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 1,
+        ".ts": 81
+      },
+      "updated": {
+        "first": "2025-02-10T14:03:46.922Z",
+        "last": "2025-02-11T04:44:34.272Z"
+      }
+    },
+    {
+      "date": "2025-02-12",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 4590.593000000004,
+          "branches": [
+            "feature/user_asp"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "ibmi-company_system": {
+          "seconds": 10788.568,
+          "branches": [
+            "main"
+          ],
+          "tasks": 3,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 13,
+        ".sqlrpgle": 2
+      },
+      "updated": {
+        "first": "2025-02-12T19:14:24.836Z",
+        "last": "2025-02-13T04:59:00.304Z"
+      }
+    },
+    {
+      "date": "2025-02-13",
+      "projects": {
+        "vscode-rpgle-ai": {
+          "seconds": 26372.011000000148,
+          "branches": [
+            "main",
+            "feature/add-steps-as-comments"
+          ],
+          "tasks": 7,
+          "debugs": 325
+        },
+        "ibmi-company_system": {
+          "seconds": 8017.4920000000075,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 390,
+        ".json": 18
+      },
+      "updated": {
+        "first": "2025-02-13T14:32:54.414Z",
+        "last": "2025-02-14T02:38:20.107Z"
+      }
+    },
+    {
+      "date": "2025-02-14",
+      "projects": {
+        "vscode-rpgle-ai": {
+          "seconds": 15932.113000000025,
+          "branches": [
+            "main"
+          ],
+          "tasks": 6,
+          "debugs": 44
+        },
+        "builder": {
+          "seconds": 3630.3720000000017,
+          "branches": [
+            "prompt-building",
+            "feature/test_files"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 132,
+        ".json": 2,
+        ".rpgle": 3
+      },
+      "updated": {
+        "first": "2025-02-14T13:36:41.191Z",
+        "last": "2025-02-14T20:02:32.574Z"
+      }
+    },
+    {
+      "date": "2025-02-19",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 9301.382000000009,
+          "branches": [
+            "change/remove_edit_mode_source_dates"
+          ],
+          "tasks": 2,
+          "debugs": 23
+        },
+        "vscode-rpgle": {
+          "seconds": 330.038,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle-ai": {
+          "seconds": 6180.525000000008,
+          "branches": [
+            "main"
+          ],
+          "tasks": 4,
+          "debugs": 99
+        },
+        "nodejs-ibmi-app": {
+          "seconds": 1980.2479999999994,
+          "branches": [
+            "mapepire"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 92,
+        ".json": 11,
+        ".rpgleinc": 1
+      },
+      "updated": {
+        "first": "2025-02-19T14:13:55.114Z",
+        "last": "2025-02-20T04:00:07.913Z"
+      }
+    },
+    {
+      "date": "2025-02-20",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 6270.82900000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle-ai": {
+          "seconds": 12481.594000000008,
+          "branches": [
+            "main"
+          ],
+          "tasks": 4,
+          "debugs": 77
+        },
+        "ibmi-company_system": {
+          "seconds": 6347.758000000005,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 9031.40300000001,
+          "branches": [
+            "master",
+            "feature/multiple_connections"
+          ],
+          "tasks": 2,
+          "debugs": 42
+        },
+        "vscode-rpgle": {
+          "seconds": 150.019,
+          "branches": [
+            "worksofliam/issue361",
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi-collab-tools": {
+          "seconds": 1980.1359999999995,
+          "branches": [
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 6
+        }
+      },
+      "saves": {
+        ".ts": 88,
+        ".json": 15
+      },
+      "updated": {
+        "first": "2025-02-20T14:00:47.722Z",
+        "last": "2025-02-21T04:53:01.524Z"
+      }
+    },
+    {
+      "date": "2025-02-21",
+      "projects": {
+        "vscode-displayfile": {
+          "seconds": 960.1129999999999,
+          "branches": [
+            "main",
+            "fix/chars_in_string"
+          ],
+          "tasks": 0,
+          "debugs": 12
+        },
+        "vscode-db2i": {
+          "seconds": 2070.2709999999993,
+          "branches": [
+            "ai-context/use-generate-sql"
+          ],
+          "tasks": 2,
+          "debugs": 10
+        },
+        "docs": {
+          "seconds": 2040.166999999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 38082.068000000014,
+          "branches": [
+            "change/remove_edit_mode_source_dates",
+            "fixes/get_members",
+            "master"
+          ],
+          "tasks": 1,
+          "debugs": 23
+        }
+      },
+      "saves": {
+        ".js": 19,
+        ".ts": 31,
+        ".json": 4,
+        ".yaml": 4
+      },
+      "updated": {
+        "first": "2025-02-21T14:43:03.510Z",
+        "last": "2025-02-22T04:49:47.493Z"
+      }
+    },
+    {
+      "date": "2025-02-24",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 4380.558000000001,
+          "branches": [
+            "fixes/get_members"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-db2i": {
+          "seconds": 28972.220999999994,
+          "branches": [
+            "ai-context/use-generate-sql",
+            "feature/singular_prompt_builder",
+            "main"
+          ],
+          "tasks": 5,
+          "debugs": 26
+        },
+        "docs": {
+          "seconds": 3630.4170000000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "codefori": {
+          "seconds": 4650.481000000003,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 84,
+        ".mdx": 151,
+        ".json": 4,
+        ".mjs": 15,
+        ".css": 7
+      },
+      "updated": {
+        "first": "2025-02-24T15:38:52.750Z",
+        "last": "2025-02-25T04:59:53.662Z"
+      }
+    },
+    {
+      "date": "2025-02-25",
+      "projects": {
+        "codefori": {
+          "seconds": 3570.4890000000023,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle-ai": {
+          "seconds": 16273.944000000029,
+          "branches": [
+            "main"
+          ],
+          "tasks": 7,
+          "debugs": 76
+        },
+        "ibmi-company_system": {
+          "seconds": 12402.342000000006,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-db2i": {
+          "seconds": 25462.961000000123,
+          "branches": [
+            "feature/singular_prompt_builder"
+          ],
+          "tasks": 36,
+          "debugs": 180
+        }
+      },
+      "saves": {
+        ".mdx": 44,
+        ".mjs": 2,
+        ".json": 33,
+        ".ts": 296
+      },
+      "updated": {
+        "first": "2025-02-25T13:37:42.064Z",
+        "last": "2025-02-26T04:59:43.695Z"
+      }
+    },
+    {
+      "date": "2025-02-26",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 15271.774000000029,
+          "branches": [
+            "feature/singular_prompt_builder",
+            "main",
+            "cleanup/typings",
+            "fix/library_name_not_supplied"
+          ],
+          "tasks": 17,
+          "debugs": 86
+        },
+        "vscode-ibmi": {
+          "seconds": 4530.564000000006,
+          "branches": [
+            "change/remove_edit_mode_source_dates",
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "docs": {
+          "seconds": 5100.751000000006,
+          "branches": [
+            "new-ai-docs"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 134,
+        ".json": 3,
+        ".mdx": 28,
+        "": 2,
+        ".yaml": 9
+      },
+      "updated": {
+        "first": "2025-02-26T14:24:02.981Z",
+        "last": "2025-02-27T04:59:58.514Z"
+      }
+    },
+    {
+      "date": "2025-02-27",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 9901.342000000015,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle-ai": {
+          "seconds": 20806.903000000068,
+          "branches": [
+            "main",
+            "feature/builder"
+          ],
+          "tasks": 13,
+          "debugs": 25
+        },
+        "builder": {
+          "seconds": 2340.264,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-wca-two": {
+          "seconds": 18092.241000000064,
+          "branches": [
+            "main"
+          ],
+          "tasks": 8,
+          "debugs": 417
+        }
+      },
+      "saves": {
+        ".json": 39,
+        ".md": 11,
+        ".ts": 269,
+        ".html": 104,
+        ".css": 19,
+        ".js": 1
+      },
+      "updated": {
+        "first": "2025-02-27T05:03:35.075Z",
+        "last": "2025-02-28T04:45:25.486Z"
+      }
+    },
+    {
+      "date": "2025-02-28",
+      "projects": {
+        "vscode-wca-two": {
+          "seconds": 43138.091999999866,
+          "branches": [
+            "main"
+          ],
+          "tasks": 8,
+          "debugs": 608
+        }
+      },
+      "saves": {
+        ".ts": 216,
+        ".json": 12,
+        ".html": 151,
+        ".css": 16
+      },
+      "updated": {
+        "first": "2025-02-28T15:32:37.288Z",
+        "last": "2025-03-01T04:25:50.479Z"
+      }
+    },
+    {
+      "date": "2025-03-02",
+      "projects": {
+        "vscode-wca-two": {
+          "seconds": 16164.982000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 4,
+          "debugs": 123
+        }
+      },
+      "saves": {
+        ".ts": 49,
+        ".html": 25,
+        ".css": 10,
+        "": 3
+      },
+      "updated": {
+        "first": "2025-03-02T17:13:26.646Z",
+        "last": "2025-03-02T21:43:25.071Z"
+      }
+    },
+    {
+      "date": "2025-03-03",
+      "projects": {
+        "vscode-wca-two": {
+          "seconds": 2250.2439999999997,
+          "branches": [
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 11
+        },
+        "wca-vscode-extension": {
+          "seconds": 1470.0909999999994,
+          "branches": [
+            "dev"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 39790.38400000003,
+          "branches": [
+            "master"
+          ],
+          "tasks": 1,
+          "debugs": 5
+        },
+        "vscode-coolest-sample-ever": {
+          "seconds": 750.1349999999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 5
+        },
+        "vscode-db2i": {
+          "seconds": 4632.562000000005,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 9,
+        ".ts": 5,
+        ".md": 1
+      },
+      "updated": {
+        "first": "2025-03-03T13:29:58.523Z",
+        "last": "2025-03-04T04:46:24.730Z"
+      }
+    },
+    {
+      "date": "2025-03-04",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 3000.3650000000002,
+          "branches": [
+            "main",
+            "fix/api_change_release"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 43146.53500000002,
+          "branches": [
+            "master"
+          ],
+          "tasks": 1,
+          "debugs": 20
+        },
+        "vscode-ibmi-fs": {
+          "seconds": 3060.3180000000007,
+          "branches": [
+            "feature/use_new_web_components"
+          ],
+          "tasks": 2,
+          "debugs": 44
+        },
+        "ibmi-company_system": {
+          "seconds": 2032.0999999999997,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle-ai": {
+          "seconds": 4518.222000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 17
+        }
+      },
+      "saves": {
+        ".json": 27,
+        ".js": 1,
+        ".ts": 148,
+        ".mjs": 3
+      },
+      "updated": {
+        "first": "2025-03-04T14:18:46.079Z",
+        "last": "2025-03-05T04:50:45.430Z"
+      }
+    },
+    {
+      "date": "2025-03-05",
+      "projects": {
+        "builder": {
+          "seconds": 6990.942000000005,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 33
+        },
+        "vscode-ibmi": {
+          "seconds": 39612.969000000005,
+          "branches": [
+            "feature/improved_log_collection",
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 45
+        }
+      },
+      "saves": {
+        ".ts": 183,
+        ".dspf": 1,
+        ".txt": 1,
+        "": 5,
+        ".json": 10
+      },
+      "updated": {
+        "first": "2025-03-05T16:00:44.441Z",
+        "last": "2025-03-06T04:58:02.190Z"
+      }
+    },
+    {
+      "date": "2025-03-06",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 21632.733000000168,
+          "branches": [
+            "feature/logging_output",
+            "master",
+            "fix/convert_basis_by_basis",
+            "pr/SanjulaGanepola/2560"
+          ],
+          "tasks": 2,
+          "debugs": 109
+        },
+        "vscode-db2i": {
+          "seconds": 19803.935000000078,
+          "branches": [
+            "fix/api_change_release"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 175,
+        ".html": 16
+      },
+      "updated": {
+        "first": "2025-03-06T14:11:08.111Z",
+        "last": "2025-03-07T03:29:05.915Z"
+      }
+    },
+    {
+      "date": "2025-03-07",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 8190.816000000012,
+          "branches": [
+            "fix/convert_basis_by_basis",
+            "master"
+          ],
+          "tasks": 1,
+          "debugs": 32
+        },
+        "vscode-db2i": {
+          "seconds": 3210.371,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle-ai": {
+          "seconds": 17721.814000000002,
+          "branches": [
+            "feature/builder"
+          ],
+          "tasks": 2,
+          "debugs": 39
+        },
+        "builder": {
+          "seconds": 569.9949999999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 151,
+        ".json": 7
+      },
+      "updated": {
+        "first": "2025-03-07T14:42:56.433Z",
+        "last": "2025-03-08T00:20:33.021Z"
+      }
+    },
+    {
+      "date": "2025-03-10",
+      "projects": {
+        "sourceorbit": {
+          "seconds": 510.05799999999994,
+          "branches": [
+            "main",
+            "fix/update_packages"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 13441.568999999994,
+          "branches": [
+            "fix/update_packages",
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 30
+        },
+        "vscode-rpgle": {
+          "seconds": 1350.1949999999997,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "soq": {
+          "seconds": 835.7890000000001,
+          "branches": [
+            "main",
+            "feature/soq"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 17,
+        ".ts": 461,
+        ".code-workspace": 1,
+        ".md": 1
+      },
+      "updated": {
+        "first": "2025-03-10T17:54:44.524Z",
+        "last": "2025-03-10T21:48:03.700Z"
+      }
+    },
+    {
+      "date": "2025-03-11",
+      "projects": {
+        "cli": {
+          "seconds": 20705.282500000085,
+          "branches": [
+            "main",
+            "feature/soq",
+            "feature/abstract_fs"
+          ],
+          "tasks": 8,
+          "debugs": 52
+        },
+        "docs": {
+          "seconds": 20705.300000000087,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "soq": {
+          "seconds": 10480.165500000026,
+          "branches": [
+            "feature/soq"
+          ],
+          "tasks": 31,
+          "debugs": 67
+        }
+      },
+      "saves": {
+        ".ts": 235,
+        ".json": 9,
+        "": 6,
+        ".js": 1,
+        ".PF": 1,
+        ".md": 3
+      },
+      "updated": {
+        "first": "2025-03-11T13:01:09.592Z",
+        "last": "2025-03-12T03:55:44.305Z"
+      }
+    },
+    {
+      "date": "2025-03-12",
+      "projects": {
+        "logicgoose": {
+          "seconds": 4950.710000000005,
+          "branches": [
+            "feature/ts"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".go": 60,
+        ".json": 9,
+        ".mod": 1,
+        ".ts": 60
+      },
+      "updated": {
+        "first": "2025-03-12T13:49:46.483Z",
+        "last": "2025-03-12T23:51:15.417Z"
+      }
+    },
+    {
+      "date": "2025-03-14",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 9944.197000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 6,
+          "debugs": 42
+        },
+        "docs": {
+          "seconds": 180.01999999999998,
+          "branches": [
+            "new-ai-docs",
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 2,
+        ".ts": 17
+      },
+      "updated": {
+        "first": "2025-03-15T01:07:52.073Z",
+        "last": "2025-03-15T03:53:36.296Z"
+      }
+    },
+    {
+      "date": "2025-03-15",
+      "projects": {
+        "codefori": {
+          "seconds": 840.0699999999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 12436.711000000012,
+          "branches": [
+            "master",
+            "cleanup/deprecated_v3"
+          ],
+          "tasks": 3,
+          "debugs": 105
+        },
+        "vscode-db2i": {
+          "seconds": 39271.480000000076,
+          "branches": [
+            "main",
+            "feature/run_multiple",
+            "feature/peek",
+            "feature/dove_graph"
+          ],
+          "tasks": 56,
+          "debugs": 279
+        }
+      },
+      "saves": {
+        ".mdx": 3,
+        ".ts": 423,
+        ".json": 19
+      },
+      "updated": {
+        "first": "2025-03-15T12:55:06.874Z",
+        "last": "2025-03-16T03:45:55.378Z"
+      }
+    },
+    {
+      "date": "2025-03-16",
+      "projects": {
+        "codefori": {
+          "seconds": 4044.4359999999997,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-db2i": {
+          "seconds": 20206.108000000055,
+          "branches": [
+            "feature/run_multiple",
+            "feature/peek",
+            "main"
+          ],
+          "tasks": 20,
+          "debugs": 100
+        },
+        "logicgoose": {
+          "seconds": 19515.347000000016,
+          "branches": [
+            "master"
+          ],
+          "tasks": 15,
+          "debugs": 30
+        },
+        "nodejs-ibmi-app": {
+          "seconds": 21852.664000000153,
+          "branches": [
+            "lg",
+            "mapepire"
+          ],
+          "tasks": 12,
+          "debugs": 24
+        }
+      },
+      "saves": {
+        ".mdx": 47,
+        ".mjs": 1,
+        ".ts": 295,
+        ".json": 8,
+        ".md": 2
+      },
+      "updated": {
+        "first": "2025-03-16T15:40:16.274Z",
+        "last": "2025-03-17T03:52:06.573Z"
+      }
+    },
+    {
+      "date": "2025-03-17",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 24349.753000000204,
+          "branches": [
+            "feature/new_mapepire_221",
+            "main"
+          ],
+          "tasks": 43,
+          "debugs": 211
+        },
+        "vscode-ibmi": {
+          "seconds": 13076.542000000027,
+          "branches": [
+            "master"
+          ],
+          "tasks": 1,
+          "debugs": 5
+        },
+        "ui": {
+          "seconds": 4230.476000000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "backend": {
+          "seconds": 4230.488000000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 4,
+          "debugs": 6
+        },
+        "spec": {
+          "seconds": 4230.486000000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 21,
+        ".ts": 105,
+        ".yaml": 21,
+        ".tsx": 10,
+        "": 2
+      },
+      "updated": {
+        "first": "2025-03-17T12:56:24.562Z",
+        "last": "2025-03-18T03:59:51.182Z"
+      }
+    },
+    {
+      "date": "2025-03-18",
+      "projects": {
+        "backend": {
+          "seconds": 20243.786499999896,
+          "branches": [
+            "main"
+          ],
+          "tasks": 19,
+          "debugs": 35
+        },
+        "spec": {
+          "seconds": 20241.0079999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "ui": {
+          "seconds": 20238.668499999887,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "docs": {
+          "seconds": 5730.850000000003,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle-ai": {
+          "seconds": 1230.0749999999998,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 3,
+        ".md": 11,
+        ".mdx": 7,
+        ".mjs": 3,
+        ".mermaid": 3,
+        ".ts": 85,
+        ".yaml": 5,
+        ".tsx": 61
+      },
+      "updated": {
+        "first": "2025-03-18T04:04:23.494Z",
+        "last": "2025-03-19T03:56:51.224Z"
+      }
+    },
+    {
+      "date": "2025-03-19",
+      "projects": {
+        "ui": {
+          "seconds": 24160.47200000011,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "backend": {
+          "seconds": 24160.50400000011,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 2,
+          "debugs": 2
+        },
+        "spec": {
+          "seconds": 24160.50600000011,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-db2i": {
+          "seconds": 3630.459000000001,
+          "branches": [
+            "feature/peek",
+            "main"
+          ],
+          "tasks": 3,
+          "debugs": 15
+        }
+      },
+      "saves": {
+        ".ts": 23,
+        ".yaml": 1,
+        ".tsx": 74,
+        ".html": 2
+      },
+      "updated": {
+        "first": "2025-03-19T12:59:21.772Z",
+        "last": "2025-03-20T03:59:54.868Z"
+      }
+    },
+    {
+      "date": "2025-03-20",
+      "projects": {
+        "ui": {
+          "seconds": 27188.68699999984,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "backend": {
+          "seconds": 27188.748499999845,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 136,
+          "debugs": 261
+        },
+        "spec": {
+          "seconds": 27188.75049999985,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 561,
+        ".json": 12,
+        ".tsx": 369,
+        ".md": 5,
+        ".yaml": 14
+      },
+      "updated": {
+        "first": "2025-03-20T12:37:33.564Z",
+        "last": "2025-03-21T03:59:41.019Z"
+      }
+    },
+    {
+      "date": "2025-03-21",
+      "projects": {
+        "ui": {
+          "seconds": 14963.422500000106,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "backend": {
+          "seconds": 14963.452500000109,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 18,
+          "debugs": 34
+        },
+        "spec": {
+          "seconds": 14963.452500000109,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".tsx": 283,
+        ".ts": 41,
+        ".yaml": 3
+      },
+      "updated": {
+        "first": "2025-03-21T18:59:19.796Z",
+        "last": "2025-03-22T03:59:56.587Z"
+      }
+    },
+    {
+      "date": "2025-03-23",
+      "projects": {
+        "ui": {
+          "seconds": 17082.438000000042,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "backend": {
+          "seconds": 17082.473000000038,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 21,
+          "debugs": 40
+        },
+        "spec": {
+          "seconds": 17082.473000000038,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".yaml": 2,
+        ".ts": 116,
+        ".json": 14,
+        ".html": 1,
+        ".tsx": 11,
+        "": 21
+      },
+      "updated": {
+        "first": "2025-03-23T21:38:47.059Z",
+        "last": "2025-03-24T03:59:58.851Z"
+      }
+    },
+    {
+      "date": "2025-03-24",
+      "projects": {
+        "ui": {
+          "seconds": 20044.047000000082,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "backend": {
+          "seconds": 20044.0965000001,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 30,
+          "debugs": 62
+        },
+        "spec": {
+          "seconds": 20044.098500000106,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-db2i": {
+          "seconds": 1455.1215,
+          "branches": [
+            "feature/peek"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "builder": {
+          "seconds": 1770.2355000000005,
+          "branches": [
+            "main",
+            "feature/used_symbols_as_code"
+          ],
+          "tasks": 0,
+          "debugs": 27
+        },
+        "Mapepire-IBMi.github.io": {
+          "seconds": 1425.2000000000007,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 228,
+        ".tsx": 174,
+        ".yaml": 9,
+        ".md": 1
+      },
+      "updated": {
+        "first": "2025-03-24T04:25:12.723Z",
+        "last": "2025-03-25T03:51:39.096Z"
+      }
+    },
+    {
+      "date": "2025-03-25",
+      "projects": {
+        "ui": {
+          "seconds": 19388.528000000017,
+          "branches": [
+            "mapepireai",
+            "feature/user_management_ui"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "backend": {
+          "seconds": 19597.793500000018,
+          "branches": [
+            "mapepireai",
+            "feature/mcp_serveer",
+            "feature/user_management_ui"
+          ],
+          "tasks": 89,
+          "debugs": 161
+        },
+        "spec": {
+          "seconds": 19597.792500000018,
+          "branches": [
+            "mapepireai",
+            "feature/mcp_serveer",
+            "feature/user_management_ui"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 2717.3315000000034,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 3
+        },
+        "vscode-db2i": {
+          "seconds": 495.05949999999996,
+          "branches": [
+            "feature/new_mapepire_221"
+          ],
+          "tasks": 1,
+          "debugs": 5
+        },
+        "builder": {
+          "seconds": 4051.4090000000047,
+          "branches": [
+            "feature/used_symbols_as_code",
+            "main",
+            "tests/support_rpgle_files"
+          ],
+          "tasks": 0,
+          "debugs": 75
+        }
+      },
+      "saves": {
+        ".ts": 328,
+        ".yaml": 19,
+        ".tsx": 129,
+        ".json": 7,
+        ".rpgle": 3,
+        ".html": 1,
+        ".code-workspace": 3
+      },
+      "updated": {
+        "first": "2025-03-25T12:59:36.693Z",
+        "last": "2025-03-26T03:59:46.031Z"
+      }
+    },
+    {
+      "date": "2025-03-26",
+      "projects": {
+        "ui": {
+          "seconds": 12226.578000000083,
+          "branches": [
+            "feature/user_management_ui",
+            "feature/mcp_serveer"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "backend": {
+          "seconds": 12226.609000000088,
+          "branches": [
+            "ui-updates",
+            "feature/user_management_ui",
+            "feature/mcp_serveer"
+          ],
+          "tasks": 18,
+          "debugs": 36
+        },
+        "spec": {
+          "seconds": 12226.609000000088,
+          "branches": [
+            "ui-updates",
+            "feature/user_management_ui",
+            "feature/mcp_serveer"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "builder": {
+          "seconds": 1755.2090000000005,
+          "branches": [
+            "feature/improved_symbol_info",
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 10
+        },
+        "vscode-rpgle-ai": {
+          "seconds": 585.0505,
+          "branches": [
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 0
+        },
+        "vscode-wca4i": {
+          "seconds": 12130.657500000043,
+          "branches": [
+            "main",
+            "cleanup/remove_tabs",
+            "feature/resolve_files_to_source"
+          ],
+          "tasks": 5,
+          "debugs": 106
+        },
+        "ibmi-company_system": {
+          "seconds": 720.0785000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 1200.1965000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 12,
+          "debugs": 66
+        }
+      },
+      "saves": {
+        ".ts": 253,
+        ".json": 8,
+        ".sqlrpgle": 3,
+        ".yaml": 7,
+        ".tsx": 83,
+        ".md": 11
+      },
+      "updated": {
+        "first": "2025-03-26T12:52:18.516Z",
+        "last": "2025-03-27T03:59:55.094Z"
+      }
+    },
+    {
+      "date": "2025-03-27",
+      "projects": {
+        "backend": {
+          "seconds": 9391.11600000001,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 3,
+          "debugs": 15
+        },
+        "vscode-rpgle": {
+          "seconds": 7651.086000000004,
+          "branches": [
+            "main",
+            "fix/rpgle_resolves"
+          ],
+          "tasks": 5,
+          "debugs": 25
+        },
+        "ibmi-company_system": {
+          "seconds": 5491.881000000003,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-wca4i": {
+          "seconds": 9631.53300000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 14
+        }
+      },
+      "saves": {
+        ".ts": 118,
+        ".json": 9
+      },
+      "updated": {
+        "first": "2025-03-27T12:43:22.949Z",
+        "last": "2025-03-28T03:59:45.784Z"
+      }
+    },
+    {
+      "date": "2025-03-28",
+      "projects": {
+        "vscode-wca4i": {
+          "seconds": 1920.1409999999992,
+          "branches": [
+            "main",
+            "fixes/pre_pga"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-db2i": {
+          "seconds": 8132.742000000016,
+          "branches": [
+            "main",
+            "fix/lateral_issues"
+          ],
+          "tasks": 3,
+          "debugs": 143
+        },
+        "vscode-ibmi": {
+          "seconds": 2970.393,
+          "branches": [
+            "cleanup/deprecated_v3"
+          ],
+          "tasks": 1,
+          "debugs": 5
+        }
+      },
+      "saves": {
+        ".ts": 165,
+        ".json": 2
+      },
+      "updated": {
+        "first": "2025-03-28T13:57:15.408Z",
+        "last": "2025-03-28T19:42:11.186Z"
+      }
+    },
+    {
+      "date": "2025-03-29",
+      "projects": {
+        "mapepire-ai": {
+          "seconds": 35646.83700000003,
+          "branches": [
+            "mapepireai",
+            "ui-updates"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".yaml": 3,
+        ".ts": 19,
+        ".tsx": 6,
+        ".json": 2
+      },
+      "updated": {
+        "first": "2025-03-29T18:03:29.436Z",
+        "last": "2025-03-30T03:57:36.459Z"
+      }
+    },
+    {
+      "date": "2025-03-31",
+      "projects": {
+        "mapepire-ai": {
+          "seconds": 15156.311999999996,
+          "branches": [
+            "ui-updates"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "ui": {
+          "seconds": 10560.772000000004,
+          "branches": [
+            "login",
+            "ui-updates"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "backend": {
+          "seconds": 10560.797000000008,
+          "branches": [
+            "ui-updates",
+            "mapepireai",
+            "feature/tests"
+          ],
+          "tasks": 12,
+          "debugs": 31
+        }
+      },
+      "saves": {
+        ".ts": 125,
+        ".tsx": 3,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-03-31T20:44:51.494Z",
+        "last": "2025-04-01T03:55:12.104Z"
+      }
+    },
+    {
+      "date": "2025-04-01",
+      "projects": {
+        "backend": {
+          "seconds": 28162.907000000036,
+          "branches": [
+            "UI",
+            "mapepireai"
+          ],
+          "tasks": 4,
+          "debugs": 15
+        },
+        "cli": {
+          "seconds": 11374.454999999998,
+          "branches": [
+            "main",
+            "feature/source_tracking"
+          ],
+          "tasks": 0,
+          "debugs": 18
+        },
+        "vscode-rpgle": {
+          "seconds": 1320.1270000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 15
+        },
+        "ibmi-company_system": {
+          "seconds": 540.0600000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 94,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-04-01T12:29:14.401Z",
+        "last": "2025-04-02T02:26:56.460Z"
+      }
+    },
+    {
+      "date": "2025-04-02",
+      "projects": {
+        "cli": {
+          "seconds": 42697.41599999993,
+          "branches": [
+            "feature/source_tracking"
+          ],
+          "tasks": 1,
+          "debugs": 11
+        }
+      },
+      "saves": {
+        ".ts": 110,
+        ".json": 1,
+        ".rpgle": 1
+      },
+      "updated": {
+        "first": "2025-04-02T12:57:51.448Z",
+        "last": "2025-04-03T03:29:35.092Z"
+      }
+    },
+    {
+      "date": "2025-04-04",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 10411.468000000012,
+          "branches": [
+            "master",
+            "feature/debugger_v3"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 62,
+        ".json": 5
+      },
+      "updated": {
+        "first": "2025-04-04T13:05:36.283Z",
+        "last": "2025-04-04T17:04:38.018Z"
+      }
+    },
+    {
+      "date": "2025-04-06",
+      "projects": {
+        "docs": {
+          "seconds": 13041.426000000007,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-db2i": {
+          "seconds": 30.007,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".mdx": 22,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-04-07T00:13:16.433Z",
+        "last": "2025-04-07T03:51:20.766Z"
+      }
+    },
+    {
+      "date": "2025-04-07",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 15366.36700000002,
+          "branches": [
+            "feature/debugger_v3",
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 17
+        },
+        "vscode-db2i": {
+          "seconds": 22698.051,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 12163.698000000013,
+          "branches": [
+            "main"
+          ],
+          "tasks": 6,
+          "debugs": 29
+        }
+      },
+      "saves": {
+        ".ts": 30,
+        ".json": 5
+      },
+      "updated": {
+        "first": "2025-04-07T13:41:44.007Z",
+        "last": "2025-04-08T03:58:24.750Z"
+      }
+    },
+    {
+      "date": "2025-04-08",
+      "projects": {
+        "ibmi-company_system": {
+          "seconds": 930.126,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 3990.4610000000002,
+          "branches": [
+            "feature/fixed_format_jump",
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 6,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-04-08T21:05:40.424Z",
+        "last": "2025-04-09T03:59:59.324Z"
+      }
+    },
+    {
+      "date": "2025-04-09",
+      "projects": {
+        "ibmi-company_system": {
+          "seconds": 13764.732000000002,
+          "branches": [
+            "main",
+            "feature/neugc_2025"
+          ],
+          "tasks": 5,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".sqlrpgle": 1,
+        ".json": 2,
+        ".dspf": 1
+      },
+      "updated": {
+        "first": "2025-04-09T12:37:13.302Z",
+        "last": "2025-04-09T20:00:01.687Z"
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "projects": {
+        "vscode-wca4i": {
+          "seconds": 13502.631000000012,
+          "branches": [
+            "main",
+            "fixes/scopes_codelenses"
+          ],
+          "tasks": 16,
+          "debugs": 62
+        },
+        "vscode-ibmi": {
+          "seconds": 7996.920000000004,
+          "branches": [
+            "feature/debugger_v3"
+          ],
+          "tasks": 0,
+          "debugs": 35
+        },
+        "vscode-ibmi-renderer": {
+          "seconds": 15868.753000000008,
+          "branches": [
+            "main"
+          ],
+          "tasks": 28,
+          "debugs": 111
+        }
+      },
+      "saves": {
+        ".json": 14,
+        ".ts": 55,
+        ".md": 2,
+        ".html": 42,
+        ".css": 4
+      },
+      "updated": {
+        "first": "2025-04-10T13:09:27.086Z",
+        "last": "2025-04-11T03:46:12.543Z"
+      }
+    },
+    {
+      "date": "2025-04-11",
+      "projects": {
+        "vscode-ibmi-renderer": {
+          "seconds": 43612.12299999997,
+          "branches": [
+            "main",
+            "feature/editor"
+          ],
+          "tasks": 34,
+          "debugs": 118
+        },
+        "builder": {
+          "seconds": 33235.85100000002,
+          "branches": [
+            "main",
+            "feature/include_block_for_selected"
+          ],
+          "tasks": 0,
+          "debugs": 30
+        }
+      },
+      "saves": {
+        ".ts": 133,
+        ".html": 9,
+        ".json": 27,
+        ".js": 107,
+        "": 2
+      },
+      "updated": {
+        "first": "2025-04-11T12:18:04.409Z",
+        "last": "2025-04-12T03:58:29.801Z"
+      }
+    },
+    {
+      "date": "2025-04-12",
+      "projects": {
+        "vscode-ibmi-renderer": {
+          "seconds": 21614.3450000001,
+          "branches": [
+            "feature/editor"
+          ],
+          "tasks": 46,
+          "debugs": 160
+        }
+      },
+      "saves": {
+        ".json": 1,
+        ".js": 147,
+        ".ts": 3,
+        ".html": 12,
+        ".css": 1
+      },
+      "updated": {
+        "first": "2025-04-12T15:44:17.455Z",
+        "last": "2025-04-12T21:54:53.593Z"
+      }
+    },
+    {
+      "date": "2025-04-13",
+      "projects": {
+        "vscode-ibmi-renderer": {
+          "seconds": 45923.20899999991,
+          "branches": [
+            "feature/editor"
+          ],
+          "tasks": 92,
+          "debugs": 326
+        },
+        "ibmi-company_system": {
+          "seconds": 8945.84500000001,
+          "branches": [
+            "main",
+            "fix/short_nemp_name"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "gitcm": {
+          "seconds": 29323.614000000067,
+          "branches": [
+            "cool"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".js": 194,
+        ".ts": 105,
+        ".html": 9,
+        ".json": 3,
+        ".css": 4
+      },
+      "updated": {
+        "first": "2025-04-13T14:59:29.026Z",
+        "last": "2025-04-14T03:44:52.309Z"
+      }
+    },
+    {
+      "date": "2025-04-14",
+      "projects": {
+        "builder": {
+          "seconds": 4410.428000000003,
+          "branches": [
+            "feature/include_block_for_selected"
+          ],
+          "tasks": 0,
+          "debugs": 15
+        },
+        "vscode-wca4i": {
+          "seconds": 4380.440000000002,
+          "branches": [
+            "fix/icon",
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 18662.454000000074,
+          "branches": [
+            "master",
+            "feature/multiple_component_versions"
+          ],
+          "tasks": 1,
+          "debugs": 87
+        }
+      },
+      "saves": {
+        ".ts": 266,
+        ".rpgle": 2,
+        ".json": 1,
+        "": 1
+      },
+      "updated": {
+        "first": "2025-04-14T12:23:40.146Z",
+        "last": "2025-04-14T21:29:29.239Z"
+      }
+    },
+    {
+      "date": "2025-04-15",
+      "projects": {
+        "vscode-ibmi-renderer": {
+          "seconds": 31489.30600000028,
+          "branches": [
+            "feature/editor"
+          ],
+          "tasks": 64,
+          "debugs": 223
+        },
+        "gitcm": {
+          "seconds": 22163.560000000172,
+          "branches": [
+            "cool"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".js": 271,
+        ".ts": 9,
+        ".json": 1,
+        ".html": 49,
+        ".dspf": 1
+      },
+      "updated": {
+        "first": "2025-04-15T13:22:45.565Z",
+        "last": "2025-04-15T23:03:59.021Z"
+      }
+    },
+    {
+      "date": "2025-04-16",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 17481.998000000032,
+          "branches": [
+            "main",
+            "fix/366_schema_list_sorting",
+            "fix/367_fix_hover_support",
+            "feature/346_use_system_names_in_columns"
+          ],
+          "tasks": 36,
+          "debugs": 332
+        }
+      },
+      "saves": {
+        ".ts": 105,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-04-16T12:37:31.292Z",
+        "last": "2025-04-16T20:06:32.111Z"
+      }
+    },
+    {
+      "date": "2025-04-17",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 4620.449000000002,
+          "branches": [
+            "main",
+            "fix/fix-day-1-cleanup"
+          ],
+          "tasks": 4,
+          "debugs": 32
+        },
+        "vscode-wca4i": {
+          "seconds": 5430.705000000005,
+          "branches": [
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 13
+        },
+        "ibmi-company_system": {
+          "seconds": 1110.0990000000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "builder": {
+          "seconds": 600.0600000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 3
+        },
+        "vscode-ibmi": {
+          "seconds": 3600.387000000003,
+          "branches": [
+            "feature/multiple_component_versions"
+          ],
+          "tasks": 0,
+          "debugs": 24
+        }
+      },
+      "saves": {
+        ".ts": 110,
+        ".sqlrpgle": 1,
+        ".json": 2,
+        "": 1,
+        ".md": 9
+      },
+      "updated": {
+        "first": "2025-04-17T12:51:44.255Z",
+        "last": "2025-04-17T18:45:22.643Z"
+      }
+    },
+    {
+      "date": "2025-04-21",
+      "projects": {
+        "ibmi-company_system": {
+          "seconds": 1140.1460000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 35533.60500000001,
+          "branches": [
+            "feature/multiple_component_versions"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 2340.1620000000003,
+          "branches": [
+            "main",
+            "fix/day_1"
+          ],
+          "tasks": 2,
+          "debugs": 20
+        }
+      },
+      "saves": {
+        ".rpgle": 5,
+        ".ts": 42
+      },
+      "updated": {
+        "first": "2025-04-21T13:03:19.785Z",
+        "last": "2025-04-22T01:51:20.074Z"
+      }
+    },
+    {
+      "date": "2025-04-22",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 11611.679000000007,
+          "branches": [
+            "fix/day_1"
+          ],
+          "tasks": 14,
+          "debugs": 128
+        },
+        "vscode-wca4i": {
+          "seconds": 1470.137,
+          "branches": [
+            "main",
+            "feature/file_explanation_depths"
+          ],
+          "tasks": 8,
+          "debugs": 27
+        },
+        "ibmi-company_system": {
+          "seconds": 6690.300000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "uclsc.github.io": {
+          "seconds": 22514.63500000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 89,
+        ".json": 23,
+        ".mdx": 82,
+        ".mjs": 13,
+        ".md": 9,
+        "": 1,
+        ".yaml": 1
+      },
+      "updated": {
+        "first": "2025-04-22T13:16:10.132Z",
+        "last": "2025-04-23T03:57:51.746Z"
+      }
+    },
+    {
+      "date": "2025-04-23",
+      "projects": {
+        "vscode-wca4i": {
+          "seconds": 8588.03400000001,
+          "branches": [
+            "main",
+            "Bala/issue_fix_44"
+          ],
+          "tasks": 4,
+          "debugs": 20
+        },
+        "vscode-rpgle": {
+          "seconds": 10442.40700000001,
+          "branches": [
+            "fix/day_1",
+            "main",
+            "fix/nested_ds_single_line",
+            "fix/libl_special_in_include"
+          ],
+          "tasks": 4,
+          "debugs": 47
+        },
+        "vscode-ibmi": {
+          "seconds": 8839.656999999997,
+          "branches": [
+            "feature/debugger_v3"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 3,
+        ".ts": 41
+      },
+      "updated": {
+        "first": "2025-04-23T12:22:38.173Z",
+        "last": "2025-04-24T03:57:42.746Z"
+      }
+    },
+    {
+      "date": "2025-04-25",
+      "projects": {
+        "vscode-wca4i": {
+          "seconds": 2220.216,
+          "branches": [
+            "venkat/issue-47"
+          ],
+          "tasks": 20,
+          "debugs": 81
+        },
+        "ibmi-company_system": {
+          "seconds": 718.926,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 14152.555000000002,
+          "branches": [
+            "feature/debugger_v3",
+            "feature/multiple_component_versions",
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 15
+        }
+      },
+      "saves": {
+        ".ts": 58,
+        ".json": 2
+      },
+      "updated": {
+        "first": "2025-04-25T15:04:41.996Z",
+        "last": "2025-04-25T22:46:40.249Z"
+      }
+    },
+    {
+      "date": "2025-04-28",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 14720.112000000008,
+          "branches": [
+            "pr/janfh/368"
+          ],
+          "tasks": 6,
+          "debugs": 38
+        }
+      },
+      "saves": {
+        ".ts": 2
+      },
+      "updated": {
+        "first": "2025-04-28T12:46:49.748Z",
+        "last": "2025-04-28T20:50:47.923Z"
+      }
+    },
+    {
+      "date": "2025-04-29",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 33776.62200000001,
+          "branches": [
+            "feature/peek"
+          ],
+          "tasks": 15,
+          "debugs": 118
+        },
+        "docs": {
+          "seconds": 1020.114,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-wca4i": {
+          "seconds": 7987.278000000003,
+          "branches": [
+            "feature/chat-history"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".mdx": 10,
+        ".ts": 27
+      },
+      "updated": {
+        "first": "2025-04-29T12:20:19.030Z",
+        "last": "2025-04-30T03:58:36.530Z"
+      }
+    },
+    {
+      "date": "2025-04-30",
+      "projects": {
+        "vscode-wca4i": {
+          "seconds": 6323.228000000006,
+          "branches": [
+            "feature/chat-history"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "ibmi-company_system": {
+          "seconds": 7129.590000000006,
+          "branches": [
+            "main"
+          ],
+          "tasks": 7,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 2,
+        ".sqlrpgle": 2,
+        ".ts": 67
+      },
+      "updated": {
+        "first": "2025-04-30T13:49:28.440Z",
+        "last": "2025-04-30T20:11:41.933Z"
+      }
+    },
+    {
+      "date": "2025-05-01",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 4860.589000000001,
+          "branches": [
+            "feature/peek",
+            "main",
+            "feature/formatter"
+          ],
+          "tasks": 2,
+          "debugs": 14
+        },
+        "vscode-ibmi": {
+          "seconds": 49653.041000000056,
+          "branches": [
+            "master",
+            "feature/asp_selection"
+          ],
+          "tasks": 2,
+          "debugs": 131
+        }
+      },
+      "saves": {
+        ".json": 2,
+        ".ts": 146,
+        "": 1
+      },
+      "updated": {
+        "first": "2025-05-01T12:23:07.229Z",
+        "last": "2025-05-02T03:59:43.964Z"
+      }
+    },
+    {
+      "date": "2025-05-02",
+      "projects": {
+        "docs": {
+          "seconds": 450.04300000000006,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 11011.572000000006,
+          "branches": [
+            "feature/asp_selection"
+          ],
+          "tasks": 1,
+          "debugs": 69
+        },
+        "vscode-wca4i": {
+          "seconds": 36660.266000000025,
+          "branches": [
+            "feature/chat-history"
+          ],
+          "tasks": 4,
+          "debugs": 14
+        }
+      },
+      "saves": {
+        ".mdx": 3,
+        ".ts": 80
+      },
+      "updated": {
+        "first": "2025-05-02T12:41:20.524Z",
+        "last": "2025-05-03T03:46:10.555Z"
+      }
+    },
+    {
+      "date": "2025-05-05",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 7059.635000000006,
+          "branches": [
+            "feature/generate_test",
+            "worksofliam/issue373"
+          ],
+          "tasks": 1,
+          "debugs": 22
+        },
+        "vscode-ibmi": {
+          "seconds": 4350.449000000001,
+          "branches": [
+            "feature/asp_selection",
+            "multiActionSupport"
+          ],
+          "tasks": 2,
+          "debugs": 31
+        },
+        "cli": {
+          "seconds": 960.1029999999997,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 52,
+        ".json": 1,
+        ".js": 3
+      },
+      "updated": {
+        "first": "2025-05-05T13:05:37.075Z",
+        "last": "2025-05-06T03:58:34.979Z"
+      }
+    },
+    {
+      "date": "2025-05-06",
+      "projects": {
+        "ibmi-company_system": {
+          "seconds": 3150.382,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "rpgiv2free": {
+          "seconds": 1200.184,
+          "branches": [
+            "main",
+            "feature/eslint"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 3767.5539999999996,
+          "branches": [
+            "feature/asp_selection"
+          ],
+          "tasks": 1,
+          "debugs": 14
+        },
+        "vscode-rpgle": {
+          "seconds": 43428.39499999998,
+          "branches": [
+            "feature/improved_completions",
+            "feature/monitor_code_action",
+            "main"
+          ],
+          "tasks": 9,
+          "debugs": 72
+        }
+      },
+      "saves": {
+        ".json": 4,
+        ".rpgle": 2,
+        ".sqlrpgle": 1,
+        ".mjs": 3,
+        ".ts": 70
+      },
+      "updated": {
+        "first": "2025-05-06T12:22:55.014Z",
+        "last": "2025-05-07T03:59:57.247Z"
+      }
+    },
+    {
+      "date": "2025-05-07",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 9244.176000000007,
+          "branches": [
+            "main"
+          ],
+          "tasks": 5,
+          "debugs": 29
+        }
+      },
+      "saves": {
+        ".ts": 26,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-05-07T13:20:11.739Z",
+        "last": "2025-05-08T03:54:43.503Z"
+      }
+    },
+    {
+      "date": "2025-05-08",
+      "projects": {
+        "ibmi-company_system": {
+          "seconds": 4740.539000000006,
+          "branches": [
+            "main"
+          ],
+          "tasks": 20,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 480.03700000000003,
+          "branches": [
+            "main"
+          ],
+          "tasks": 3,
+          "debugs": 6
+        },
+        "vscode-ibmi": {
+          "seconds": 7081.034000000009,
+          "branches": [
+            "feature/asp_selection"
+          ],
+          "tasks": 1,
+          "debugs": 32
+        },
+        "vscode-rpgle": {
+          "seconds": 7837.132000000006,
+          "branches": [
+            "feature/generate_test_case"
+          ],
+          "tasks": 1,
+          "debugs": 9
+        }
+      },
+      "saves": {
+        ".sqlrpgle": 17,
+        ".json": 4,
+        ".rpgleinc": 3,
+        ".bnddir": 3,
+        ".dspf": 3,
+        ".ts": 42
+      },
+      "updated": {
+        "first": "2025-05-08T13:43:43.386Z",
+        "last": "2025-05-08T19:38:39.773Z"
+      }
+    },
+    {
+      "date": "2025-05-09",
+      "projects": {
+        "cli": {
+          "seconds": 4830.447000000004,
+          "branches": [
+            "main",
+            "feature/cs_srvpgm"
+          ],
+          "tasks": 1,
+          "debugs": 30
+        },
+        "vscode-rpgle": {
+          "seconds": 1770.2489999999998,
+          "branches": [
+            "feature/generate_test_case"
+          ],
+          "tasks": 0,
+          "debugs": 3
+        },
+        "vscode-ibmi": {
+          "seconds": 11690.852000000028,
+          "branches": [
+            "feature/asp_selection"
+          ],
+          "tasks": 2,
+          "debugs": 40
+        },
+        "vscode-wca4i": {
+          "seconds": 9031.459000000008,
+          "branches": [
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 43
+        }
+      },
+      "saves": {
+        ".json": 1,
+        ".ts": 150,
+        ".sqlrpgle": 1
+      },
+      "updated": {
+        "first": "2025-05-09T13:43:30.532Z",
+        "last": "2025-05-09T19:27:54.706Z"
+      }
+    },
+    {
+      "date": "2025-05-12",
+      "projects": {
+        "vscode-wca4i": {
+          "seconds": 2640.329,
+          "branches": [
+            "feature/issue-38"
+          ],
+          "tasks": 2,
+          "debugs": 20
+        },
+        "ibmi-company_system": {
+          "seconds": 2310.544000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi-testing": {
+          "seconds": 6540.818000000005,
+          "branches": [
+            "main"
+          ],
+          "tasks": 6,
+          "debugs": 49
+        },
+        "vscode-ibmi": {
+          "seconds": 3360.4020000000014,
+          "branches": [
+            "feature/asp_selection"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 6451.144000000007,
+          "branches": [
+            "feature/cs_srvpgm"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 22,
+        ".json": 3
+      },
+      "updated": {
+        "first": "2025-05-12T14:32:56.061Z",
+        "last": "2025-05-12T19:06:19.331Z"
+      }
+    },
+    {
+      "date": "2025-05-13",
+      "projects": {
+        "cli": {
+          "seconds": 38533.504000000015,
+          "branches": [
+            "fix/binder_bob"
+          ],
+          "tasks": 0,
+          "debugs": 33
+        },
+        "docs": {
+          "seconds": 38533.54600000002,
+          "branches": [
+            "fix/binder_bob"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 157,
+        ".md": 2
+      },
+      "updated": {
+        "first": "2025-05-13T12:56:36.062Z",
+        "last": "2025-05-14T03:43:56.251Z"
+      }
+    },
+    {
+      "date": "2025-05-14",
+      "projects": {
+        "ibmi-company_system": {
+          "seconds": 1384.6560000000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-wca4i": {
+          "seconds": 1140.0180000000003,
+          "branches": [
+            "feature/issue-38"
+          ],
+          "tasks": 2,
+          "debugs": 14
+        },
+        "vscode-rpgle": {
+          "seconds": 31002.11999999998,
+          "branches": [
+            "pr/SanjulaGanepola/382"
+          ],
+          "tasks": 0,
+          "debugs": 12
+        },
+        "vscode-ibmi-testing": {
+          "seconds": 570.0709999999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 1,
+          "debugs": 10
+        }
+      },
+      "saves": {
+        ".ts": 96,
+        ".json": 2
+      },
+      "updated": {
+        "first": "2025-05-14T14:44:14.057Z",
+        "last": "2025-05-15T01:47:29.684Z"
+      }
+    },
+    {
+      "date": "2025-05-15",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 3840.4330000000027,
+          "branches": [
+            "feature/asp_selection"
+          ],
+          "tasks": 1,
+          "debugs": 18
+        },
+        "docs": {
+          "seconds": 930.132,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 20,
+        ".mdx": 7
+      },
+      "updated": {
+        "first": "2025-05-15T13:12:52.311Z",
+        "last": "2025-05-15T19:26:42.230Z"
+      }
+    },
+    {
+      "date": "2025-05-18",
+      "projects": {
+        "cli": {
+          "seconds": 210.022,
+          "branches": [
+            "fix/binder_bob"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 18634.075999999997,
+          "branches": [
+            "pr/SanjulaGanepola/382"
+          ],
+          "tasks": 1,
+          "debugs": 9
+        },
+        "ibmi-company_system": {
+          "seconds": 270.03299999999996,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 3
+      },
+      "updated": {
+        "first": "2025-05-18T19:57:09.177Z",
+        "last": "2025-05-19T03:59:02.375Z"
+      }
+    },
+    {
+      "date": "2025-05-20",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 3300.4469999999997,
+          "branches": [
+            "main"
+          ],
+          "tasks": 11,
+          "debugs": 81
+        },
+        "ibmi-company_system": {
+          "seconds": 8053.386000000007,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 690.101,
+          "branches": [
+            "feature/asp_selection"
+          ],
+          "tasks": 1,
+          "debugs": 15
+        }
+      },
+      "saves": {
+        ".dspf": 1,
+        ".ts": 4
+      },
+      "updated": {
+        "first": "2025-05-20T13:49:49.034Z",
+        "last": "2025-05-21T02:12:38.847Z"
+      }
+    },
+    {
+      "date": "2025-05-21",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 4212.935000000003,
+          "branches": [
+            "feature/asp_selection"
+          ],
+          "tasks": 1,
+          "debugs": 14
+        }
+      },
+      "saves": {
+        ".ts": 3
+      },
+      "updated": {
+        "first": "2025-05-21T14:31:57.219Z",
+        "last": "2025-05-22T00:07:42.263Z"
+      }
+    },
+    {
+      "date": "2025-05-27",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 2910.2620000000006,
+          "branches": [
+            "main",
+            "fix/file_range"
+          ],
+          "tasks": 0,
+          "debugs": 24
+        },
+        "vscode-db2i": {
+          "seconds": 1530.1279999999997,
+          "branches": [
+            "main",
+            "feature/new_example"
+          ],
+          "tasks": 3,
+          "debugs": 15
+        },
+        "vscode-ibmi": {
+          "seconds": 2930.901,
+          "branches": [
+            "feature/asp_selection",
+            "feature/debugger_v3"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "sourceorbit": {
+          "seconds": 1170.1289999999997,
+          "branches": [
+            "fix/binder_bob"
+          ],
+          "tasks": 0,
+          "debugs": 15
+        },
+        "cli": {
+          "seconds": 960.116,
+          "branches": [
+            "main"
+          ],
+          "tasks": 3,
+          "debugs": 6
+        },
+        "vs": {
+          "seconds": 960.118,
+          "branches": [
+            "main"
+          ],
+          "tasks": 1,
+          "debugs": 5
+        }
+      },
+      "saves": {
+        ".ts": 102,
+        ".json": 2
+      },
+      "updated": {
+        "first": "2025-05-27T13:55:26.267Z",
+        "last": "2025-05-27T18:39:53.602Z"
+      }
+    },
+    {
+      "date": "2025-05-28",
+      "projects": {
+        "docs": {
+          "seconds": 6273.555000000009,
+          "branches": [
+            "feature/updated_docs"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".mdx": 4
+      },
+      "updated": {
+        "first": "2025-05-28T14:59:41.877Z",
+        "last": "2025-05-28T18:45:59.165Z"
+      }
+    },
+    {
+      "date": "2025-05-29",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 2130.201,
+          "branches": [
+            "main"
+          ],
+          "tasks": 1,
+          "debugs": 7
+        },
+        "cli": {
+          "seconds": 11070.745000000015,
+          "branches": [
+            "feature/source_tracking"
+          ],
+          "tasks": 0,
+          "debugs": 12
+        },
+        "docs": {
+          "seconds": 18066.544000000034,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 1,
+        ".ts": 33,
+        ".mdx": 11
+      },
+      "updated": {
+        "first": "2025-05-29T13:01:25.866Z",
+        "last": "2025-05-29T21:30:15.985Z"
+      }
+    },
+    {
+      "date": "2025-05-30",
+      "projects": {
+        "cli": {
+          "seconds": 16051.934000000025,
+          "branches": [
+            "change/iproj_usage"
+          ],
+          "tasks": 0,
+          "debugs": 84
+        },
+        "docs": {
+          "seconds": 16051.973000000018,
+          "branches": [
+            "change/iproj_usage"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vs": {
+          "seconds": 16051.975000000017,
+          "branches": [
+            "change/iproj_usage"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 230,
+        ".json": 12,
+        ".md": 10
+      },
+      "updated": {
+        "first": "2025-05-30T12:50:51.658Z",
+        "last": "2025-05-30T19:24:10.653Z"
+      }
+    },
+    {
+      "date": "2025-06-02",
+      "projects": {
+        "cli": {
+          "seconds": 2310.224,
+          "branches": [
+            "change/iproj_usage"
+          ],
+          "tasks": 0,
+          "debugs": 3
+        },
+        "vscode-wca4i": {
+          "seconds": 4834.019,
+          "branches": [
+            "main",
+            "fix/remove_json5"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 7441.06000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-db2i": {
+          "seconds": 570.068,
+          "branches": [
+            "feature/new_example"
+          ],
+          "tasks": 1,
+          "debugs": 9
+        }
+      },
+      "saves": {
+        ".clle": 1,
+        ".ts": 41,
+        ".json": 3
+      },
+      "updated": {
+        "first": "2025-06-02T14:03:02.725Z",
+        "last": "2025-06-02T20:23:34.124Z"
+      }
+    },
+    {
+      "date": "2025-06-03",
+      "projects": {
+        "vscode-ibmi-renderer": {
+          "seconds": 240.02800000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-wca4i": {
+          "seconds": 5317.892000000001,
+          "branches": [
+            "main",
+            "feature/jenkinsfile"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 8991.173000000004,
+          "branches": [
+            "feature/mcp"
+          ],
+          "tasks": 13,
+          "debugs": 24
+        }
+      },
+      "saves": {
+        ".json": 22,
+        "": 9,
+        ".ts": 88,
+        ".code-workspace": 1
+      },
+      "updated": {
+        "first": "2025-06-03T12:51:55.872Z",
+        "last": "2025-06-03T19:52:38.933Z"
+      }
+    },
+    {
+      "date": "2025-06-04",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 16534.406000000017,
+          "branches": [
+            "main",
+            "feature/statement_history_improvements"
+          ],
+          "tasks": 10,
+          "debugs": 52
+        },
+        "vscode-ibmi": {
+          "seconds": 11017.964000000004,
+          "branches": [
+            "master"
+          ],
+          "tasks": 3,
+          "debugs": 19
+        },
+        "docs": {
+          "seconds": 480.054,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 56,
+        ".json": 14
+      },
+      "updated": {
+        "first": "2025-06-04T13:15:58.549Z",
+        "last": "2025-06-04T23:16:18.167Z"
+      }
+    },
+    {
+      "date": "2025-06-06",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 5461.293000000005,
+          "branches": [
+            "feature/debugger_v3",
+            "outputToFileDescription"
+          ],
+          "tasks": 2,
+          "debugs": 35
+        },
+        "ibmi-company_system": {
+          "seconds": 8179.119000000007,
+          "branches": [
+            "main"
+          ],
+          "tasks": 17,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 14756.412000000013,
+          "branches": [
+            "feature/steps",
+            "feature/build_steps"
+          ],
+          "tasks": 1,
+          "debugs": 11
+        },
+        "vs": {
+          "seconds": 14756.44100000001,
+          "branches": [
+            "feature/steps",
+            "feature/build_steps"
+          ],
+          "tasks": 53,
+          "debugs": 246
+        },
+        "vscode-db2i": {
+          "seconds": 2250.2229999999995,
+          "branches": [
+            "main"
+          ],
+          "tasks": 1,
+          "debugs": 14
+        }
+      },
+      "saves": {
+        ".ts": 157,
+        ".json": 11
+      },
+      "updated": {
+        "first": "2025-06-06T13:01:34.884Z",
+        "last": "2025-06-06T18:41:28.427Z"
+      }
+    },
+    {
+      "date": "2025-06-10",
+      "projects": {
+        "cli": {
+          "seconds": 5880.720000000004,
+          "branches": [
+            "feature/mcp",
+            "fix/parse_cl_with_brackets",
+            "main",
+            "fix/better_support_for_srcfile",
+            "feature/build_steps"
+          ],
+          "tasks": 3,
+          "debugs": 9
+        },
+        "vscode-ibmi": {
+          "seconds": 8794.020999999997,
+          "branches": [
+            "master",
+            "feature/debug_version_check"
+          ],
+          "tasks": 1,
+          "debugs": 7
+        },
+        "sourceorbit": {
+          "seconds": 860.519,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "ibmi-company_system": {
+          "seconds": 2820.372,
+          "branches": [
+            "main"
+          ],
+          "tasks": 3,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 102,
+        ".json": 2
+      },
+      "updated": {
+        "first": "2025-06-10T13:00:28.741Z",
+        "last": "2025-06-10T21:58:16.335Z"
+      }
+    },
+    {
+      "date": "2025-06-11",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 18299.187000000005,
+          "branches": [
+            "master"
+          ],
+          "tasks": 2,
+          "debugs": 14
+        }
+      },
+      "saves": {
+        ".ts": 11,
+        ".json": 6
+      },
+      "updated": {
+        "first": "2025-06-11T12:52:21.352Z",
+        "last": "2025-06-12T03:57:49.392Z"
+      }
+    },
+    {
+      "date": "2025-06-12",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 1026.5819999999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 4,
+          "debugs": 20
+        },
+        "cli": {
+          "seconds": 49266.05000000002,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 10,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 158,
+        ".json": 4,
+        "": 8,
+        ".js": 1
+      },
+      "updated": {
+        "first": "2025-06-12T12:32:09.733Z",
+        "last": "2025-06-13T03:59:26.889Z"
+      }
+    },
+    {
+      "date": "2025-06-16",
+      "projects": {
+        "cli": {
+          "seconds": 36366.38199999997,
+          "branches": [
+            "understand",
+            "main"
+          ],
+          "tasks": 13,
+          "debugs": 10
+        },
+        "docs": {
+          "seconds": 36366.45399999997,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 2100.2840000000006,
+          "branches": [
+            "master"
+          ],
+          "tasks": 1,
+          "debugs": 18
+        },
+        "vscode-db2i": {
+          "seconds": 1050.105,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".code-workspace": 2,
+        ".md": 10,
+        ".ts": 219,
+        ".json": 40,
+        "": 13,
+        ".js": 1
+      },
+      "updated": {
+        "first": "2025-06-16T15:41:47.136Z",
+        "last": "2025-06-17T03:48:15.583Z"
+      }
+    },
+    {
+      "date": "2025-06-17",
+      "projects": {
+        "docs": {
+          "seconds": 16664.351000000042,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 16544.299000000035,
+          "branches": [
+            "feature/source_tracking"
+          ],
+          "tasks": 0,
+          "debugs": 135
+        }
+      },
+      "saves": {
+        ".ts": 133
+      },
+      "updated": {
+        "first": "2025-06-17T12:12:10.199Z",
+        "last": "2025-06-18T03:59:45.856Z"
+      }
+    },
+    {
+      "date": "2025-06-18",
+      "projects": {
+        "cli": {
+          "seconds": 24953.975000000064,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 5,
+        ".md": 14
+      },
+      "updated": {
+        "first": "2025-06-18T14:45:31.161Z",
+        "last": "2025-06-19T03:59:45.185Z"
+      }
+    },
+    {
+      "date": "2025-06-19",
+      "projects": {
+        "docs": {
+          "seconds": 25789.66999999988,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 25444.57699999985,
+          "branches": [
+            "understand",
+            "main",
+            "cleanup/remove_use_of_glob_for_cache"
+          ],
+          "tasks": 6,
+          "debugs": 58
+        }
+      },
+      "saves": {
+        ".md": 26,
+        ".json": 4,
+        ".ts": 86,
+        ".SQLRPGLE": 3,
+        ".BND": 1,
+        ".RPGLE": 1
+      },
+      "updated": {
+        "first": "2025-06-19T12:57:30.173Z",
+        "last": "2025-06-20T03:55:23.428Z"
+      }
+    },
+    {
+      "date": "2025-06-23",
+      "projects": {
+        "cli": {
+          "seconds": 17681.685000000074,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "understand-testing": {
+          "seconds": 8809.72100000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 10,
+        "": 3,
+        ".RPGLEINC": 9,
+        ".SQLRPGLE": 8,
+        ".RPGLE": 6,
+        ".rpgle": 50,
+        ".sqlrpgle": 13
+      },
+      "updated": {
+        "first": "2025-06-23T14:10:07.554Z",
+        "last": "2025-06-23T19:25:30.540Z"
+      }
+    },
+    {
+      "date": "2025-06-24",
+      "projects": {
+        "cli": {
+          "seconds": 3420.4600000000014,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 8,
+          "debugs": 14
+        },
+        "docs": {
+          "seconds": 4590.580000000003,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "understand-testing": {
+          "seconds": 3411.7020000000016,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 600.044,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 420.0449999999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".code-workspace": 3,
+        ".sql": 2,
+        ".ts": 51,
+        "": 1,
+        ".json": 4,
+        ".mdx": 2,
+        ".RPGLE": 1
+      },
+      "updated": {
+        "first": "2025-06-24T13:38:42.538Z",
+        "last": "2025-06-25T03:59:44.976Z"
+      }
+    },
+    {
+      "date": "2025-06-25",
+      "projects": {
+        "blog": {
+          "seconds": 3984.3070000000002,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "node-gt": {
+          "seconds": 3804.297000000001,
+          "branches": [
+            "mapepire"
+          ],
+          "tasks": 3,
+          "debugs": 6
+        },
+        "cli": {
+          "seconds": 4878.281000000004,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".md": 1,
+        "": 2,
+        ".ts": 58,
+        ".json": 3
+      },
+      "updated": {
+        "first": "2025-06-25T13:34:06.872Z",
+        "last": "2025-06-26T03:44:25.474Z"
+      }
+    },
+    {
+      "date": "2025-06-26",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 14401.74200000006,
+          "branches": [
+            "master",
+            "feature/server_settings_2"
+          ],
+          "tasks": 1,
+          "debugs": 69
+        },
+        "cli": {
+          "seconds": 24275.09349999998,
+          "branches": [
+            "understand",
+            "main",
+            "fix/makefile_rules_override"
+          ],
+          "tasks": 18,
+          "debugs": 34
+        },
+        "vs": {
+          "seconds": 9220.46550000003,
+          "branches": [
+            "fix/makefile_rules_override",
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "ibmi-company_system": {
+          "seconds": 1885.1965000000016,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 22,
+        ".ts": 126,
+        ".code-workspace": 1
+      },
+      "updated": {
+        "first": "2025-06-26T12:56:14.938Z",
+        "last": "2025-06-27T03:49:20.413Z"
+      }
+    },
+    {
+      "date": "2025-06-27",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 8627.57400000001,
+          "branches": [
+            "feature/server_settings_2",
+            "master",
+            "feature/source_sequence_rendering"
+          ],
+          "tasks": 2,
+          "debugs": 54
+        },
+        "cli": {
+          "seconds": 4226.129000000002,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 1,
+          "debugs": 2
+        },
+        "ibmi-company_system": {
+          "seconds": 600.076,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 4410.475000000004,
+          "branches": [
+            "main",
+            "fix/crash_388"
+          ],
+          "tasks": 0,
+          "debugs": 9
+        }
+      },
+      "saves": {
+        ".json": 2,
+        ".ts": 100,
+        ".rpgle": 11
+      },
+      "updated": {
+        "first": "2025-06-27T12:24:56.717Z",
+        "last": "2025-06-27T20:24:25.174Z"
+      }
+    },
+    {
+      "date": "2025-06-30",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 7547.929000000006,
+          "branches": [
+            "main",
+            "feature/binding_parameters"
+          ],
+          "tasks": 2,
+          "debugs": 15
+        },
+        "ibmi-company_system": {
+          "seconds": 720.0759999999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "docs": {
+          "seconds": 11485.21699999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 3390.3889999999997,
+          "branches": [
+            "master",
+            "fix/new_config_fallback"
+          ],
+          "tasks": 1,
+          "debugs": 18
+        }
+      },
+      "saves": {
+        ".ts": 51,
+        ".mdx": 24,
+        ".mjs": 4
+      },
+      "updated": {
+        "first": "2025-06-30T14:06:14.286Z",
+        "last": "2025-06-30T19:56:30.012Z"
+      }
+    },
+    {
+      "date": "2025-07-01",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 2010.1679999999994,
+          "branches": [
+            "master"
+          ],
+          "tasks": 1,
+          "debugs": 10
+        },
+        "vscode-db2i": {
+          "seconds": 48684.2380000002,
+          "branches": [
+            "feature/binding_parameters"
+          ],
+          "tasks": 27,
+          "debugs": 140
+        }
+      },
+      "saves": {
+        ".ts": 147,
+        ".json": 3
+      },
+      "updated": {
+        "first": "2025-07-01T12:34:13.907Z",
+        "last": "2025-07-02T03:59:39.173Z"
+      }
+    },
+    {
+      "date": "2025-07-08",
+      "projects": {
+        "opmrpg": {
+          "seconds": 7304.922000000009,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "sourceorbit": {
+          "seconds": 29554.82200000004,
+          "branches": [
+            "main",
+            "feature/language_provider"
+          ],
+          "tasks": 0,
+          "debugs": 3
+        }
+      },
+      "saves": {
+        ".ts": 324
+      },
+      "updated": {
+        "first": "2025-07-08T14:41:16.808Z",
+        "last": "2025-07-09T03:44:16.690Z"
+      }
+    },
+    {
+      "date": "2025-07-09",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 3690.3480000000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "opmrpg": {
+          "seconds": 42269.83099999998,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 9
+        },
+        "sourceorbit": {
+          "seconds": 3060.3939999999993,
+          "branches": [
+            "feature/language_provider"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 230,
+        ".js": 1,
+        ".json": 2
+      },
+      "updated": {
+        "first": "2025-07-09T13:05:28.716Z",
+        "last": "2025-07-10T03:55:36.990Z"
+      }
+    },
+    {
+      "date": "2025-07-10",
+      "projects": {
+        "opmrpg": {
+          "seconds": 6270.700000000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 39
+        },
+        "vscode-rpgle": {
+          "seconds": 11436.095999999998,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 127,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-07-10T13:13:41.122Z",
+        "last": "2025-07-10T18:27:26.486Z"
+      }
+    },
+    {
+      "date": "2025-07-11",
+      "projects": {
+        "opmrpg": {
+          "seconds": 13640.71800000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 26
+        },
+        "ibmi-company_system": {
+          "seconds": 3870.435999999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 60,
+        ".sqlrpgle": 1,
+        ".RPGLE": 2
+      },
+      "updated": {
+        "first": "2025-07-11T13:14:39.122Z",
+        "last": "2025-07-12T03:59:54.568Z"
+      }
+    },
+    {
+      "date": "2025-07-14",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 6780.817000000008,
+          "branches": [
+            "main",
+            "worksofliam/issue402"
+          ],
+          "tasks": 2,
+          "debugs": 50
+        },
+        "opmrpg": {
+          "seconds": 8581.081000000013,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 3
+        },
+        "payroll-from-qsys": {
+          "seconds": 1712.4710000000007,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 11819.130000000014,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vs": {
+          "seconds": 11819.155000000013,
+          "branches": [
+            "main"
+          ],
+          "tasks": 11,
+          "debugs": 81
+        }
+      },
+      "saves": {
+        ".ts": 214,
+        ".json": 1,
+        ".rpgle": 1
+      },
+      "updated": {
+        "first": "2025-07-14T12:37:04.566Z",
+        "last": "2025-07-14T20:16:46.503Z"
+      }
+    },
+    {
+      "date": "2025-07-15",
+      "projects": {
+        "opmrpg": {
+          "seconds": 9606.911000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 9
+        },
+        "cli": {
+          "seconds": 22412.529000000024,
+          "branches": [
+            "fix/language_server",
+            "main",
+            "understand"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vs": {
+          "seconds": 14085.790000000008,
+          "branches": [
+            "fix/language_server"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "ibmi-company_system": {
+          "seconds": 11769.770000000024,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 7,
+        ".ts": 2,
+        "": 3
+      },
+      "updated": {
+        "first": "2025-07-15T13:15:42.261Z",
+        "last": "2025-07-15T19:29:45.536Z"
+      }
+    },
+    {
+      "date": "2025-07-16",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 2820.3200000000006,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "opmrpg": {
+          "seconds": 4470.556000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 38
+        },
+        "cli": {
+          "seconds": 15962.218000000028,
+          "branches": [
+            "api/refactor_ref_methods",
+            "main",
+            "feature/static_language_provider",
+            "understand"
+          ],
+          "tasks": 3,
+          "debugs": 9
+        },
+        "vs": {
+          "seconds": 6720.951000000008,
+          "branches": [
+            "feature/static_language_provider"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "understand-server": {
+          "seconds": 1740.2200000000003,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 345,
+        ".SQLRPG": 4,
+        ".json": 20,
+        ".txt": 1,
+        ".rule": 49,
+        "": 2
+      },
+      "updated": {
+        "first": "2025-07-16T13:30:04.748Z",
+        "last": "2025-07-17T03:59:33.517Z"
+      }
+    },
+    {
+      "date": "2025-07-17",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 39906.338000000025,
+          "branches": [
+            "main",
+            "worksofliam/issue407",
+            "fix/references_prototypes",
+            "fix/symbol_list_changes"
+          ],
+          "tasks": 2,
+          "debugs": 88
+        },
+        "ibmi-company_system": {
+          "seconds": 4320.534000000003,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 194,
+        ".sqlrpgle": 1,
+        ".dspf": 1,
+        ".code-snippets": 1,
+        ".rpgleinc": 3
+      },
+      "updated": {
+        "first": "2025-07-17T13:23:20.806Z",
+        "last": "2025-07-18T03:59:45.950Z"
+      }
+    },
+    {
+      "date": "2025-07-18",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 16412.618000000017,
+          "branches": [
+            "fix/symbol_list_changes",
+            "main"
+          ],
+          "tasks": 5,
+          "debugs": 46
+        },
+        "ibmi-company_system": {
+          "seconds": 3279.0539999999996,
+          "branches": [
+            "main"
+          ],
+          "tasks": 4,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 5100.516000000003,
+          "branches": [
+            "master"
+          ],
+          "tasks": 2,
+          "debugs": 143
+        }
+      },
+      "saves": {
+        ".ts": 177,
+        ".rpgle": 6,
+        "": 1,
+        ".json": 17
+      },
+      "updated": {
+        "first": "2025-07-18T14:47:38.674Z",
+        "last": "2025-07-19T03:59:43.599Z"
+      }
+    },
+    {
+      "date": "2025-07-19",
+      "projects": {
+        "ibmi-company_system": {
+          "seconds": 1620.142,
+          "branches": [
+            "main"
+          ],
+          "tasks": 18,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".rpgle": 18,
+        ".json": 4
+      },
+      "updated": {
+        "first": "2025-07-19T04:02:20.706Z",
+        "last": "2025-07-19T04:55:49.128Z"
+      }
+    },
+    {
+      "date": "2025-07-20",
+      "projects": {
+        "ibmi-company_system": {
+          "seconds": 3062.9860000000017,
+          "branches": [
+            "main"
+          ],
+          "tasks": 14,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 22054.418000000103,
+          "branches": [
+            "feature/modular_action_api",
+            "ai"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 1650.1840000000007,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "docs": {
+          "seconds": 1650.189,
+          "branches": [
+            "fix/lookup_for_binding_directory"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-gotonext": {
+          "seconds": 3930.669000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 2,
+          "debugs": 130
+        }
+      },
+      "saves": {
+        ".dspf": 11,
+        ".sqlrpgle": 18,
+        ".ts": 107,
+        ".json": 5
+      },
+      "updated": {
+        "first": "2025-07-20T15:13:18.455Z",
+        "last": "2025-07-21T03:11:05.272Z"
+      }
+    },
+    {
+      "date": "2025-07-21",
+      "projects": {
+        "cli": {
+          "seconds": 25953.28700000018,
+          "branches": [
+            "fix/lookup_for_binding_directory",
+            "main",
+            "feature/makefile_partial_builds",
+            "understand",
+            "feature/remote_testing"
+          ],
+          "tasks": 20,
+          "debugs": 58
+        },
+        "docs": {
+          "seconds": 25953.349000000177,
+          "branches": [
+            "feature/makefile_partial_builds"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "ibmi-company_system": {
+          "seconds": 3330.4330000000004,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 6270.927000000007,
+          "branches": [
+            "fix/symbol_list_changes",
+            "main",
+            "fix/ignore_test_functions"
+          ],
+          "tasks": 5,
+          "debugs": 33
+        },
+        "vscode-wca4i": {
+          "seconds": 3540.345,
+          "branches": [
+            "feature/lsp"
+          ],
+          "tasks": 12,
+          "debugs": 58
+        },
+        "vscode-ibmi": {
+          "seconds": 8911.493000000002,
+          "branches": [
+            "feature/custom-client",
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".js": 30,
+        ".json": 63,
+        ".ts": 337,
+        "": 7,
+        ".md": 3
+      },
+      "updated": {
+        "first": "2025-07-21T12:42:40.137Z",
+        "last": "2025-07-22T03:59:46.458Z"
+      }
+    },
+    {
+      "date": "2025-07-22",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 5340.667000000008,
+          "branches": [
+            "fix/fixed_ranges_412",
+            "main",
+            "worksofliam/issue414"
+          ],
+          "tasks": 5,
+          "debugs": 71
+        },
+        "ibmi-company_system": {
+          "seconds": 960.1309999999999,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 26384.742000000177,
+          "branches": [
+            "worksofliam/issue145",
+            "main",
+            "understand"
+          ],
+          "tasks": 27,
+          "debugs": 64
+        }
+      },
+      "saves": {
+        "": 3,
+        ".ts": 227,
+        ".js": 4,
+        ".rpgle": 2,
+        ".json": 1,
+        ".code-workspace": 2
+      },
+      "updated": {
+        "first": "2025-07-22T12:31:09.834Z",
+        "last": "2025-07-22T22:51:52.856Z"
+      }
+    },
+    {
+      "date": "2025-07-23",
+      "projects": {
+        "cli": {
+          "seconds": 25694.308000000154,
+          "branches": [
+            "feature/makefile_partial_builds",
+            "understand",
+            "main"
+          ],
+          "tasks": 11,
+          "debugs": 41
+        },
+        "docs": {
+          "seconds": 25694.36800000016,
+          "branches": [
+            "feature/makefile_partial_builds"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vs": {
+          "seconds": 13030.825000000012,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-wca4i": {
+          "seconds": 7320.8960000000025,
+          "branches": [
+            "wca4i-next"
+          ],
+          "tasks": 42,
+          "debugs": 144
+        }
+      },
+      "saves": {
+        ".ts": 382,
+        ".md": 7,
+        ".json": 10,
+        ".code-workspace": 1,
+        "": 3
+      },
+      "updated": {
+        "first": "2025-07-23T13:10:51.519Z",
+        "last": "2025-07-24T03:59:45.640Z"
+      }
+    },
+    {
+      "date": "2025-07-24",
+      "projects": {
+        "cli": {
+          "seconds": 27891.47449999988,
+          "branches": [
+            "main",
+            "feature/ignore_undefined_object_types",
+            "understand"
+          ],
+          "tasks": 4,
+          "debugs": 18
+        },
+        "vs": {
+          "seconds": 27636.528499999888,
+          "branches": [
+            "feature/ignore_undefined_object_types"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 141,
+        ".code-workspace": 1,
+        "": 1
+      },
+      "updated": {
+        "first": "2025-07-24T12:26:44.838Z",
+        "last": "2025-07-25T03:59:53.922Z"
+      }
+    },
+    {
+      "date": "2025-07-26",
+      "projects": {
+        "flowerbooksco": {
+          "seconds": 49638.17599999987,
+          "branches": [
+            "main"
+          ],
+          "tasks": 23,
+          "debugs": 45
+        }
+      },
+      "saves": {
+        ".json": 2,
+        ".ts": 41,
+        "": 3
+      },
+      "updated": {
+        "first": "2025-07-26T14:10:21.755Z",
+        "last": "2025-07-27T03:57:40.229Z"
+      }
+    },
+    {
+      "date": "2025-07-27",
+      "projects": {
+        "flowerbooksco": {
+          "seconds": 28951.364000000136,
+          "branches": [
+            "main"
+          ],
+          "tasks": 44,
+          "debugs": 85
+        }
+      },
+      "saves": {
+        ".ts": 196,
+        ".pug": 116,
+        "": 5
+      },
+      "updated": {
+        "first": "2025-07-27T18:23:32.425Z",
+        "last": "2025-07-28T03:59:30.642Z"
+      }
+    },
+    {
+      "date": "2025-07-28",
+      "projects": {
+        "vscode-ibmi-renderer": {
+          "seconds": 420.3040000000001,
+          "branches": [
+            "feature/editor",
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 22404.08600000016,
+          "branches": [
+            "main",
+            "feature/with_parents_children"
+          ],
+          "tasks": 0,
+          "debugs": 60
+        },
+        "docs": {
+          "seconds": 22404.124000000164,
+          "branches": [
+            "feature/with_parents_children"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vs": {
+          "seconds": 22404.128000000164,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 9895.050000000001,
+          "branches": [
+            "main",
+            "worksofliam/issue425",
+            "worksofliam/issue427"
+          ],
+          "tasks": 1,
+          "debugs": 29
+        },
+        "ibmi-company_system": {
+          "seconds": 180.018,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-clle": {
+          "seconds": 90.014,
+          "branches": [
+            "pr/bobcozzi/35"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 255,
+        ".json": 1,
+        "": 1,
+        ".md": 2
+      },
+      "updated": {
+        "first": "2025-07-28T12:54:18.440Z",
+        "last": "2025-07-28T22:45:32.794Z"
+      }
+    },
+    {
+      "date": "2025-07-29",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 52312.49500000003,
+          "branches": [
+            "worksofliam/issue427",
+            "main",
+            "feature/i_spec"
+          ],
+          "tasks": 5,
+          "debugs": 52
+        },
+        "ibmi-company_system": {
+          "seconds": 2220.2430000000004,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".rpgle": 17,
+        ".ts": 129,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-07-29T12:53:45.626Z",
+        "last": "2025-07-30T03:59:44.402Z"
+      }
+    },
+    {
+      "date": "2025-07-30",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 13861.70300000002,
+          "branches": [
+            "feature/i_spec",
+            "main"
+          ],
+          "tasks": 3,
+          "debugs": 55
+        },
+        "vscode-wca4i": {
+          "seconds": 2550.3210000000013,
+          "branches": [
+            "feature/lsp"
+          ],
+          "tasks": 6,
+          "debugs": 37
+        },
+        "cli": {
+          "seconds": 600.0880000000001,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi-renderer": {
+          "seconds": 5280.559000000001,
+          "branches": [
+            "feature/editor"
+          ],
+          "tasks": 10,
+          "debugs": 19
+        },
+        "ibmi-company_system": {
+          "seconds": 4500.498000000003,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 157,
+        ".json": 10
+      },
+      "updated": {
+        "first": "2025-07-30T13:45:07.214Z",
+        "last": "2025-07-31T02:34:56.030Z"
+      }
+    },
+    {
+      "date": "2025-07-31",
+      "projects": {
+        "vscode-ibmi-renderer": {
+          "seconds": 3060.412000000001,
+          "branches": [
+            "feature/editor"
+          ],
+          "tasks": 6,
+          "debugs": 15
+        },
+        "cli": {
+          "seconds": 5250.802000000006,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 29,
+        ".json": 1,
+        ".yaml": 1
+      },
+      "updated": {
+        "first": "2025-07-31T12:19:07.236Z",
+        "last": "2025-07-31T19:08:29.512Z"
+      }
+    },
+    {
+      "date": "2025-08-11",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 6120.805000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 3,
+          "debugs": 23
+        },
+        "ibmi-company_system": {
+          "seconds": 750.079,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 7590.936000000006,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 18,
+          "debugs": 36
+        },
+        "codefori": {
+          "seconds": 15787.584000000023,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 78,
+        ".json": 1,
+        "": 4,
+        ".mdx": 8
+      },
+      "updated": {
+        "first": "2025-08-11T14:13:06.895Z",
+        "last": "2025-08-12T03:59:55.771Z"
+      }
+    },
+    {
+      "date": "2025-08-12",
+      "projects": {
+        "codefori": {
+          "seconds": 2070.271,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 3810.3930000000023,
+          "branches": [
+            "main",
+            "fix/completion_in_blocks"
+          ],
+          "tasks": 8,
+          "debugs": 70
+        },
+        "vscode-db2i": {
+          "seconds": 930.1040000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".mdx": 44,
+        ".ts": 37,
+        ".json": 2
+      },
+      "updated": {
+        "first": "2025-08-12T04:19:30.306Z",
+        "last": "2025-08-13T03:54:53.795Z"
+      }
+    },
+    {
+      "date": "2025-08-13",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 54079.21500000023,
+          "branches": [
+            "main",
+            "feature/function_suggestions"
+          ],
+          "tasks": 54,
+          "debugs": 337
+        },
+        "ibmi-company_system": {
+          "seconds": 11641.677000000014,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 600.0589999999999,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 375,
+        ".sample": 1,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-08-13T12:48:01.668Z",
+        "last": "2025-08-14T03:59:55.075Z"
+      }
+    },
+    {
+      "date": "2025-08-14",
+      "projects": {
+        "cli": {
+          "seconds": 41784.14299999986,
+          "branches": [
+            "understand",
+            "feature/single_mode_only"
+          ],
+          "tasks": 13,
+          "debugs": 26
+        },
+        "vscode-clle": {
+          "seconds": 6414.414000000007,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "ibmi-company_system": {
+          "seconds": 2569.614000000001,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 6,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 2460.2650000000003,
+          "branches": [
+            "pr/chrjorgensen/2799"
+          ],
+          "tasks": 2,
+          "debugs": 20
+        },
+        "vscode-rpgle": {
+          "seconds": 33130.24300000006,
+          "branches": [
+            "feature/function_suggestions"
+          ],
+          "tasks": 15,
+          "debugs": 81
+        }
+      },
+      "saves": {
+        ".ts": 266,
+        ".json": 9,
+        "": 2,
+        ".sqlrpgle": 1,
+        ".code-snippets": 2
+      },
+      "updated": {
+        "first": "2025-08-14T04:03:48.145Z",
+        "last": "2025-08-15T03:20:10.359Z"
+      }
+    },
+    {
+      "date": "2025-08-15",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 60.010999999999996,
+          "branches": [
+            "feature/function_suggestions",
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "docs": {
+          "seconds": 2610.3630000000007,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "ibmi-company_system": {
+          "seconds": 33743.72800000001,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 2,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 2130.307,
+          "branches": [
+            "understand"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi-renderer": {
+          "seconds": 44410.18300000005,
+          "branches": [
+            "feature/editor",
+            "feature/editors/record_format_keywords",
+            "pr/janfh/9"
+          ],
+          "tasks": 14,
+          "debugs": 35
+        }
+      },
+      "saves": {
+        ".json": 3,
+        ".mdx": 1,
+        ".ts": 95,
+        ".rpgle": 8,
+        ".js": 8
+      },
+      "updated": {
+        "first": "2025-08-15T13:50:33.802Z",
+        "last": "2025-08-16T03:46:28.894Z"
+      }
+    },
+    {
+      "date": "2025-08-18",
+      "projects": {
+        "cli": {
+          "seconds": 4110.554000000001,
+          "branches": [
+            "understand",
+            "feature/single_mode_only"
+          ],
+          "tasks": 2,
+          "debugs": 4
+        },
+        "ibmi-company_system": {
+          "seconds": 2640.415000000001,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".js": 1,
+        ".ts": 8,
+        ".json": 2,
+        ".sqlrpgle": 2
+      },
+      "updated": {
+        "first": "2025-08-18T13:31:51.092Z",
+        "last": "2025-08-18T15:44:25.205Z"
+      }
+    },
+    {
+      "date": "2025-08-19",
+      "projects": {
+        "vscode-ibmi-renderer": {
+          "seconds": 690.049,
+          "branches": [
+            "pr/janfh/9"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "cli": {
+          "seconds": 36249.42800000001,
+          "branches": [
+            "feature/function_list",
+            "main",
+            "understand",
+            "feature/setup-cli"
+          ],
+          "tasks": 14,
+          "debugs": 28
+        },
+        "opmrpg": {
+          "seconds": 8465.104000000005,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 3120.3800000000006,
+          "branches": [
+            "main",
+            "worksofliam/issue449"
+          ],
+          "tasks": 4,
+          "debugs": 26
+        },
+        "ibmi-company_system": {
+          "seconds": 390.05699999999996,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 203,
+        ".md": 3,
+        ".json": 10,
+        "": 3
+      },
+      "updated": {
+        "first": "2025-08-19T14:16:39.792Z",
+        "last": "2025-08-20T03:59:57.857Z"
+      }
+    },
+    {
+      "date": "2025-08-20",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 1290.1519999999996,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 5
+      },
+      "updated": {
+        "first": "2025-08-20T13:26:31.503Z",
+        "last": "2025-08-20T21:08:24.390Z"
+      }
+    },
+    {
+      "date": "2025-08-21",
+      "projects": {
+        "cli": {
+          "seconds": 31633.276000000245,
+          "branches": [
+            "main",
+            "feature/setup-cli"
+          ],
+          "tasks": 35,
+          "debugs": 58
+        },
+        "vscode-db2i": {
+          "seconds": 780.095,
+          "branches": [
+            "feature/command_api"
+          ],
+          "tasks": 4,
+          "debugs": 18
+        },
+        "backend": {
+          "seconds": 15093.715999999993,
+          "branches": [
+            "mapepireai"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 19,
+        ".ts": 307,
+        "": 1
+      },
+      "updated": {
+        "first": "2025-08-21T13:19:10.645Z",
+        "last": "2025-08-22T03:59:48.235Z"
+      }
+    },
+    {
+      "date": "2025-08-22",
+      "projects": {
+        "cli": {
+          "seconds": 5820.638000000006,
+          "branches": [
+            "feature/setup-cli"
+          ],
+          "tasks": 6,
+          "debugs": 8
+        },
+        "ibmi-company_system": {
+          "seconds": 1500.1689999999999,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 81
+      },
+      "updated": {
+        "first": "2025-08-22T15:28:34.101Z",
+        "last": "2025-08-22T20:13:44.993Z"
+      }
+    },
+    {
+      "date": "2025-08-23",
+      "projects": {
+        "ibmi-company_system": {
+          "seconds": 271.257,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-rpgle": {
+          "seconds": 44564.65799999982,
+          "branches": [
+            "main",
+            "worksofliam/issue453"
+          ],
+          "tasks": 4,
+          "debugs": 32
+        }
+      },
+      "saves": {
+        ".rpgle": 1,
+        ".ts": 15,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-08-23T15:24:27.636Z",
+        "last": "2025-08-24T03:57:29.042Z"
+      }
+    },
+    {
+      "date": "2025-08-26",
+      "projects": {
+        "vscode-rpgle": {
+          "seconds": 3630.4759999999987,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 24
+        },
+        "vscode-db2i": {
+          "seconds": 23085.24600000014,
+          "branches": [
+            "pr/jonnyz32/422",
+            "main",
+            "feature/output_parameters",
+            "worksofliam/issue426"
+          ],
+          "tasks": 20,
+          "debugs": 103
+        },
+        "vscode-extractor": {
+          "seconds": 1260.2179999999998,
+          "branches": [
+            "main"
+          ],
+          "tasks": 6,
+          "debugs": 0
+        },
+        "vscode-e2": {
+          "seconds": 1050.1609999999998,
+          "branches": [
+            "main"
+          ],
+          "tasks": 8,
+          "debugs": 23
+        }
+      },
+      "saves": {
+        ".ts": 160,
+        ".json": 33,
+        ".md": 1
+      },
+      "updated": {
+        "first": "2025-08-26T12:20:59.160Z",
+        "last": "2025-08-26T20:52:28.643Z"
+      }
+    },
+    {
+      "date": "2025-08-27",
+      "projects": {
+        "vscode-db2i": {
+          "seconds": 17950.933000000034,
+          "branches": [
+            "feature/output_parameters"
+          ],
+          "tasks": 2,
+          "debugs": 9
+        },
+        "bob-code-next": {
+          "seconds": 37541.601000000126,
+          "branches": [
+            "main",
+            "feature/ibm_tool_class",
+            "feature/vscode_uri_tools"
+          ],
+          "tasks": 9,
+          "debugs": 43
+        }
+      },
+      "saves": {
+        ".ts": 254,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-08-27T12:52:01.973Z",
+        "last": "2025-08-28T03:59:51.252Z"
+      }
+    },
+    {
+      "date": "2025-08-28",
+      "projects": {
+        "mapepire-server": {
+          "seconds": 3220.704000000001,
+          "branches": [
+            "main",
+            "fix-batch-operations"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 12153.131000000021,
+          "branches": [
+            "main",
+            "feature/findings_preview_fix",
+            "feature/bob_threads"
+          ],
+          "tasks": 19,
+          "debugs": 97
+        },
+        "vscode-ibmi": {
+          "seconds": 240.029,
+          "branches": [
+            "pr/yuvalnn/2826"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".java": 1,
+        ".json": 12,
+        ".ts": 110
+      },
+      "updated": {
+        "first": "2025-08-28T13:05:44.984Z",
+        "last": "2025-08-28T20:08:37.996Z"
+      }
+    },
+    {
+      "date": "2025-09-01",
+      "projects": {
+        "virtual-vscode": {
+          "seconds": 28541.052999999996,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 7
+      },
+      "updated": {
+        "first": "2025-09-01T19:56:39.513Z",
+        "last": "2025-09-02T03:53:24.201Z"
+      }
+    },
+    {
+      "date": "2025-09-02",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 53506.82800000002,
+          "branches": [
+            "debug-with-bob"
+          ],
+          "tasks": 18,
+          "debugs": 90
+        }
+      },
+      "saves": {
+        ".json": 1,
+        ".ts": 345,
+        ".baseline": 2,
+        ".tsx": 5,
+        ".md": 1
+      },
+      "updated": {
+        "first": "2025-09-02T13:07:56.354Z",
+        "last": "2025-09-03T03:59:50.192Z"
+      }
+    },
+    {
+      "date": "2025-09-03",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 37729.6460000002,
+          "branches": [
+            "debug-with-bob",
+            "feature/edit_diff_service"
+          ],
+          "tasks": 15,
+          "debugs": 404
+        },
+        "mapepire-js": {
+          "seconds": 16857.012000000028,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 48
+        }
+      },
+      "saves": {
+        ".ts": 252,
+        ".md": 1,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-09-03T13:45:17.688Z",
+        "last": "2025-09-04T03:59:23.809Z"
+      }
+    },
+    {
+      "date": "2025-09-04",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 4594.568000000006,
+          "branches": [
+            "pr/yuvalnn/2826"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "mapepire-server": {
+          "seconds": 2140.868,
+          "branches": [
+            "fix-batch-operations"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 15823.357000000049,
+          "branches": [
+            "feature/edit_diff_service"
+          ],
+          "tasks": 9,
+          "debugs": 139
+        }
+      },
+      "saves": {
+        ".ts": 123,
+        ".json": 12
+      },
+      "updated": {
+        "first": "2025-09-04T12:24:56.465Z",
+        "last": "2025-09-04T18:56:37.188Z"
+      }
+    },
+    {
+      "date": "2025-09-05",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 53189.75299999995,
+          "branches": [
+            "feature/edit_diff_service",
+            "debug-with-bob"
+          ],
+          "tasks": 15,
+          "debugs": 130
+        },
+        "mapepire-js": {
+          "seconds": 3348.5250000000015,
+          "branches": [
+            "spec"
+          ],
+          "tasks": 0,
+          "debugs": 42
+        }
+      },
+      "saves": {
+        ".ts": 40,
+        ".tsx": 21,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-09-05T12:13:05.060Z",
+        "last": "2025-09-06T03:59:32.634Z"
+      }
+    },
+    {
+      "date": "2025-09-07",
+      "projects": {
+        "multi-agent-poc": {
+          "seconds": 34138.26400000032,
+          "branches": [
+            "main"
+          ],
+          "tasks": 146,
+          "debugs": 184
+        }
+      },
+      "saves": {
+        ".json": 10,
+        ".ts": 419,
+        ".md": 73
+      },
+      "updated": {
+        "first": "2025-09-07T12:56:41.777Z",
+        "last": "2025-09-08T03:59:53.424Z"
+      }
+    },
+    {
+      "date": "2025-09-08",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 52853.138999999785,
+          "branches": [
+            "debug-with-bob",
+            "feat/llm_attribution_notes",
+            "feature/new_mode_architecture",
+            "feature/debug_mode",
+            "feature/dynamic_tool_names",
+            "main"
+          ],
+          "tasks": 18,
+          "debugs": 68
+        },
+        "mapepire-js": {
+          "seconds": 4103.794000000002,
+          "branches": [
+            "spec"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 294,
+        ".json": 1,
+        ".tsx": 6
+      },
+      "updated": {
+        "first": "2025-09-08T12:41:39.203Z",
+        "last": "2025-09-09T03:39:52.639Z"
+      }
+    },
+    {
+      "date": "2025-09-09",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 43585.65400000008,
+          "branches": [
+            "feature/new_mode_architecture",
+            "feature/dynamic_tool_names",
+            "feat/llm_attribution_notes"
+          ],
+          "tasks": 6,
+          "debugs": 15
+        },
+        "mapepire-js": {
+          "seconds": 490.45799999999997,
+          "branches": [
+            "spec"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 1,
+        ".ts": 41
+      },
+      "updated": {
+        "first": "2025-09-09T12:41:00.252Z",
+        "last": "2025-09-10T03:51:02.606Z"
+      }
+    },
+    {
+      "date": "2025-09-10",
+      "projects": {
+        "mapepire-js": {
+          "seconds": 2780.931000000001,
+          "branches": [
+            "spec"
+          ],
+          "tasks": 0,
+          "debugs": 9
+        }
+      },
+      "saves": {
+        ".json": 2,
+        ".ts": 2
+      },
+      "updated": {
+        "first": "2025-09-10T13:42:25.070Z",
+        "last": "2025-09-10T17:30:34.037Z"
+      }
+    },
+    {
+      "date": "2025-09-11",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 52525.499999999825,
+          "branches": [
+            "main",
+            "feature/modern_findings_branch"
+          ],
+          "tasks": 9,
+          "debugs": 38
+        }
+      },
+      "saves": {
+        ".ts": 203
+      },
+      "updated": {
+        "first": "2025-09-11T13:03:08.639Z",
+        "last": "2025-09-12T03:45:14.102Z"
+      }
+    },
+    {
+      "date": "2025-09-12",
+      "projects": {
+        "bob-walkthroughs": {
+          "seconds": 10980.233000000011,
+          "branches": [
+            "main"
+          ],
+          "tasks": 6,
+          "debugs": 107
+        },
+        "mapepire-js": {
+          "seconds": 3580.499,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "multi-agent-poc": {
+          "seconds": 36336.32600000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 69,
+          "debugs": 135
+        }
+      },
+      "saves": {
+        ".json": 52,
+        ".ts": 230,
+        "": 15,
+        ".md": 24,
+        ".jsx": 94,
+        ".html": 5,
+        ".js": 9,
+        ".css": 14
+      },
+      "updated": {
+        "first": "2025-09-12T12:49:25.566Z",
+        "last": "2025-09-13T03:59:47.477Z"
+      }
+    },
+    {
+      "date": "2025-09-16",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 4050.4360000000015,
+          "branches": [
+            "feature/dynamic_tool_names",
+            "feature/debug_mode"
+          ],
+          "tasks": 3,
+          "debugs": 20
+        }
+      },
+      "saves": {
+        ".ts": 43,
+        ".tsx": 1
+      },
+      "updated": {
+        "first": "2025-09-16T12:22:49.527Z",
+        "last": "2025-09-17T03:48:58.548Z"
+      }
+    },
+    {
+      "date": "2025-09-17",
+      "projects": {
+        "bob-walkthroughs": {
+          "seconds": 750.07,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "ibmi-company_system": {
+          "seconds": 8064.508000000005,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 40106.704000000005,
+          "branches": [
+            "main",
+            "feature/terms_and_conditions"
+          ],
+          "tasks": 3,
+          "debugs": 19
+        }
+      },
+      "saves": {
+        ".md": 7,
+        ".tsx": 42,
+        ".ts": 32
+      },
+      "updated": {
+        "first": "2025-09-17T12:58:43.114Z",
+        "last": "2025-09-18T03:55:31.292Z"
+      }
+    },
+    {
+      "date": "2025-09-18",
+      "projects": {
+        "ibmi-company_system": {
+          "seconds": 3218.9890000000014,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-walkthroughs": {
+          "seconds": 43679.90899999994,
+          "branches": [
+            "main"
+          ],
+          "tasks": 4,
+          "debugs": 129
+        },
+        "bob-code-next": {
+          "seconds": 9361.415000000019,
+          "branches": [
+            "feature/terms_and_conditions"
+          ],
+          "tasks": 12,
+          "debugs": 59
+        },
+        "txc-lab": {
+          "seconds": 14509.809000000014,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 200,
+        ".tsx": 49,
+        ".json": 15,
+        ".md": 5
+      },
+      "updated": {
+        "first": "2025-09-18T12:54:29.509Z",
+        "last": "2025-09-19T03:50:47.925Z"
+      }
+    },
+    {
+      "date": "2025-09-19",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 3180.3570000000004,
+          "branches": [
+            "feature/terms_and_conditions"
+          ],
+          "tasks": 6,
+          "debugs": 15
+        },
+        "bob-walkthroughs": {
+          "seconds": 14360.765000000003,
+          "branches": [
+            "main",
+            "openDoc"
+          ],
+          "tasks": 10,
+          "debugs": 135
+        }
+      },
+      "saves": {
+        ".ts": 72,
+        ".tsx": 10,
+        ".json": 12,
+        ".md": 34,
+        "": 1
+      },
+      "updated": {
+        "first": "2025-09-19T12:36:04.287Z",
+        "last": "2025-09-19T19:27:11.314Z"
+      }
+    },
+    {
+      "date": "2025-09-22",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 40980.06300000002,
+          "branches": [
+            "feature/edit_diff_service",
+            "main",
+            "feature/edit_server_with_rollback",
+            "feature/dynamic_tool_names",
+            "change/review_service_as_threads",
+            "feature/bob_threads",
+            "feature/bob_command_registry",
+            "txcDelete",
+            "useEnvVarforBackend"
+          ],
+          "tasks": 24,
+          "debugs": 91
+        },
+        "vscode-ibmi": {
+          "seconds": 1143.323,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-walkthroughs": {
+          "seconds": 3720.436000000003,
+          "branches": [
+            "main"
+          ],
+          "tasks": 4,
+          "debugs": 74
+        },
+        "vulnerable-webapp": {
+          "seconds": 150.014,
+          "branches": [
+            "boblab-1758561056859",
+            "boblab-1758561605401"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 19,
+        ".ts": 185,
+        ".md": 1
+      },
+      "updated": {
+        "first": "2025-09-22T12:51:30.552Z",
+        "last": "2025-09-23T03:59:38.678Z"
+      }
+    },
+    {
+      "date": "2025-09-23",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 41829.13299999997,
+          "branches": [
+            "txcDelete",
+            "hide-budget-indicator-feedback",
+            "feature/mode_tool_registers"
+          ],
+          "tasks": 9,
+          "debugs": 15
+        },
+        "bob-walkthroughs": {
+          "seconds": 4980.547000000003,
+          "branches": [
+            "pr/Chetan-Hireholi/5",
+            "main"
+          ],
+          "tasks": 13,
+          "debugs": 60
+        },
+        "txc-lab": {
+          "seconds": 1500.2069999999999,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-simple-nes": {
+          "seconds": 5580.564000000002,
+          "branches": [
+            "master"
+          ],
+          "tasks": 38,
+          "debugs": 92
+        }
+      },
+      "saves": {
+        ".ts": 227,
+        "": 3,
+        ".json": 25,
+        ".md": 4,
+        ".cts": 1
+      },
+      "updated": {
+        "first": "2025-09-23T13:21:36.659Z",
+        "last": "2025-09-24T03:59:49.536Z"
+      }
+    },
+    {
+      "date": "2025-09-24",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 1023.564,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-simple-nes": {
+          "seconds": 38203.72199999991,
+          "branches": [
+            "master"
+          ],
+          "tasks": 31,
+          "debugs": 101
+        },
+        "bob-walkthroughs": {
+          "seconds": 6090.674000000006,
+          "branches": [
+            "java-modernization",
+            "main"
+          ],
+          "tasks": 11,
+          "debugs": 66
+        },
+        "bob-code-next": {
+          "seconds": 5100.659000000004,
+          "branches": [
+            "feature/mode_tool_registers"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "sourceorbit": {
+          "seconds": 6091.838000000003,
+          "branches": [
+            "tools"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 194,
+        ".md": 3,
+        ".tsx": 7,
+        ".json": 9
+      },
+      "updated": {
+        "first": "2025-09-24T04:02:05.058Z",
+        "last": "2025-09-25T03:59:45.659Z"
+      }
+    },
+    {
+      "date": "2025-09-25",
+      "projects": {
+        "bob-walkthroughs": {
+          "seconds": 7410.810000000008,
+          "branches": [
+            "main"
+          ],
+          "tasks": 10,
+          "debugs": 52
+        },
+        "bob-code-next": {
+          "seconds": 7724.880000000011,
+          "branches": [
+            "feature/mode_tool_registers"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "txc-lab": {
+          "seconds": 240.013,
+          "branches": [
+            "boblab-1758729828306"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "agentic-lab": {
+          "seconds": 240.023,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".md": 42,
+        ".json": 13,
+        ".ts": 8,
+        "": 1
+      },
+      "updated": {
+        "first": "2025-09-25T12:32:20.911Z",
+        "last": "2025-09-25T21:01:54.535Z"
+      }
+    },
+    {
+      "date": "2025-09-26",
+      "projects": {
+        "bob-walkthroughs": {
+          "seconds": 6240.932000000012,
+          "branches": [
+            "main"
+          ],
+          "tasks": 1,
+          "debugs": 13
+        },
+        "bob-code-next": {
+          "seconds": 4440.3830000000025,
+          "branches": [
+            "main",
+            "fix/handle_invalid_url_lengths"
+          ],
+          "tasks": 3,
+          "debugs": 27
+        },
+        "vscode-db2i": {
+          "seconds": 2160.3070000000007,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 2,
+        ".ts": 15
+      },
+      "updated": {
+        "first": "2025-09-26T12:42:35.939Z",
+        "last": "2025-09-26T16:22:26.356Z"
+      }
+    },
+    {
+      "date": "2025-09-27",
+      "projects": {
+        "vscode-ai-reflection": {
+          "seconds": 11392.724000000017,
+          "branches": [
+            "master"
+          ],
+          "tasks": 32,
+          "debugs": 209
+        },
+        "txc-lab": {
+          "seconds": 2767.5240000000003,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 26,
+        ".ts": 150
+      },
+      "updated": {
+        "first": "2025-09-27T23:56:40.751Z",
+        "last": "2025-09-28T03:56:26.117Z"
+      }
+    },
+    {
+      "date": "2025-09-28",
+      "projects": {
+        "txc-lab": {
+          "seconds": 5571.993000000004,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 31,
+        ".md": 10,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-09-28T16:05:37.279Z",
+        "last": "2025-09-29T02:10:18.121Z"
+      }
+    },
+    {
+      "date": "2025-09-29",
+      "projects": {
+        "bob-walkthroughs": {
+          "seconds": 19742.58100000005,
+          "branches": [
+            "pr/julioe-sanchezd/12",
+            "main"
+          ],
+          "tasks": 5,
+          "debugs": 61
+        },
+        "txc-lab": {
+          "seconds": 3217.7690000000025,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 6121.329000000003,
+          "branches": [
+            "main",
+            "fix/api_input_error_handling"
+          ],
+          "tasks": 3,
+          "debugs": 29
+        },
+        "vscode-ai-reflection": {
+          "seconds": 27283.872999999978,
+          "branches": [
+            "feature/participants"
+          ],
+          "tasks": 17,
+          "debugs": 152
+        },
+        "ibmi-company_system": {
+          "seconds": 570.089,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".tsx": 20,
+        ".ts": 180,
+        ".json": 28
+      },
+      "updated": {
+        "first": "2025-09-29T12:21:32.630Z",
+        "last": "2025-09-30T03:59:54.072Z"
+      }
+    },
+    {
+      "date": "2025-09-30",
+      "projects": {
+        "vscode-ai-reflection": {
+          "seconds": 8371.011000000008,
+          "branches": [
+            "feature/participants"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 56
+      },
+      "updated": {
+        "first": "2025-09-30T14:57:18.377Z",
+        "last": "2025-09-30T20:05:12.717Z"
+      }
+    },
+    {
+      "date": "2025-10-01",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 8633.57900000001,
+          "branches": [
+            "theme"
+          ],
+          "tasks": 9,
+          "debugs": 31
+        },
+        "bob-walkthroughs": {
+          "seconds": 12078.970000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 8,
+          "debugs": 43
+        }
+      },
+      "saves": {
+        ".ts": 2,
+        ".css": 2,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-10-01T13:09:10.823Z",
+        "last": "2025-10-01T18:55:27.792Z"
+      }
+    },
+    {
+      "date": "2025-10-02",
+      "projects": {
+        "vscode-wca-two": {
+          "seconds": 720.1129999999998,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 3,
+        ".ts": 1
+      },
+      "updated": {
+        "first": "2025-10-02T13:22:10.912Z",
+        "last": "2025-10-02T18:00:42.058Z"
+      }
+    },
+    {
+      "date": "2025-10-09",
+      "projects": {
+        "txc-lab": {
+          "seconds": 210.023,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 43
+      },
+      "updated": {
+        "first": "2025-10-09T13:38:28.330Z",
+        "last": "2025-10-10T03:52:15.983Z"
+      }
+    },
+    {
+      "date": "2025-10-14",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 3330.228,
+          "branches": [
+            "feat/llm_attribution_schema"
+          ],
+          "tasks": 6,
+          "debugs": 21
+        },
+        "vscode-db2i": {
+          "seconds": 2650.2709999999997,
+          "branches": [
+            "main",
+            "deletethis"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 1
+      },
+      "updated": {
+        "first": "2025-10-14T12:51:19.560Z",
+        "last": "2025-10-14T13:46:49.794Z"
+      }
+    },
+    {
+      "date": "2025-10-15",
+      "projects": {
+        "ibmi-company_system": {
+          "seconds": 24332.320000000032,
+          "branches": [
+            "feature/new_dept_program"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".dspf": 2
+      },
+      "updated": {
+        "first": "2025-10-15T15:47:21.514Z",
+        "last": "2025-10-15T22:51:27.342Z"
+      }
+    },
+    {
+      "date": "2025-10-17",
+      "projects": {
+        "cool-rahul": {
+          "seconds": 390.034,
+          "branches": [
+            "master"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        "": 1
+      },
+      "updated": {
+        "first": "2025-10-17T13:00:53.236Z",
+        "last": "2025-10-18T03:53:55.317Z"
+      }
+    },
+    {
+      "date": "2025-10-20",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 40270.825000000084,
+          "branches": [
+            "attribution_distance",
+            "kc-large-file-read"
+          ],
+          "tasks": 9,
+          "debugs": 21
+        },
+        "report": {
+          "seconds": 8609.651000000003,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 25,
+        ".txt": 2,
+        ".md": 1,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-10-20T12:48:56.728Z",
+        "last": "2025-10-21T03:59:29.885Z"
+      }
+    },
+    {
+      "date": "2025-10-21",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 48485.91099999988,
+          "branches": [
+            "master",
+            "feature/mapepire_internals"
+          ],
+          "tasks": 6,
+          "debugs": 170
+        },
+        "vscode-db2i": {
+          "seconds": 17806.428000000073,
+          "branches": [
+            "deletethis"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 7,
+        ".ts": 277,
+        ".js": 1,
+        ".code-snippets": 1,
+        "": 1
+      },
+      "updated": {
+        "first": "2025-10-21T14:29:25.593Z",
+        "last": "2025-10-22T03:59:36.794Z"
+      }
+    },
+    {
+      "date": "2025-10-22",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 51210.78900000006,
+          "branches": [
+            "feature/mode_tool_registers",
+            "feature/bob_command_registry"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 217
+      },
+      "updated": {
+        "first": "2025-10-22T12:27:55.457Z",
+        "last": "2025-10-23T03:59:50.942Z"
+      }
+    },
+    {
+      "date": "2025-10-23",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 52147.17499999991,
+          "branches": [
+            "feature/mode_tool_registers",
+            "shao_ibmid_3"
+          ],
+          "tasks": 30,
+          "debugs": 183
+        }
+      },
+      "saves": {
+        ".ts": 359,
+        ".json": 13
+      },
+      "updated": {
+        "first": "2025-10-23T13:16:33.690Z",
+        "last": "2025-10-24T03:46:01.802Z"
+      }
+    },
+    {
+      "date": "2025-10-26",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 24615.408999999996,
+          "branches": [
+            "feature/mapepire_internals"
+          ],
+          "tasks": 0,
+          "debugs": 33
+        }
+      },
+      "saves": {
+        ".ts": 44,
+        ".json": 3
+      },
+      "updated": {
+        "first": "2025-10-26T20:58:56.086Z",
+        "last": "2025-10-27T03:50:41.417Z"
+      }
+    },
+    {
+      "date": "2025-10-27",
+      "projects": {
+        "multi-agent-poc": {
+          "seconds": 5637.313000000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "vscode-ibmi": {
+          "seconds": 21451.222999999998,
+          "branches": [
+            "feature/mapepire_internals"
+          ],
+          "tasks": 1,
+          "debugs": 6
+        }
+      },
+      "saves": {},
+      "updated": {
+        "first": "2025-10-27T20:21:45.585Z",
+        "last": "2025-10-28T03:57:03.201Z"
+      }
+    },
+    {
+      "date": "2025-10-28",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 26370.83800000002,
+          "branches": [
+            "feature/mapepire_internals"
+          ],
+          "tasks": 0,
+          "debugs": 23
+        }
+      },
+      "saves": {
+        ".ts": 28
+      },
+      "updated": {
+        "first": "2025-10-28T15:40:00.329Z",
+        "last": "2025-10-28T23:00:05.386Z"
+      }
+    },
+    {
+      "date": "2025-10-29",
+      "projects": {
+        "vscode-ibmi": {
+          "seconds": 3690.587,
+          "branches": [
+            "feature/mapepire_internals"
+          ],
+          "tasks": 0,
+          "debugs": 41
+        }
+      },
+      "saves": {
+        ".ts": 36,
+        "": 1
+      },
+      "updated": {
+        "first": "2025-10-29T04:04:40.223Z",
+        "last": "2025-10-29T05:06:31.942Z"
+      }
+    },
+    {
+      "date": "2025-11-01",
+      "projects": {
+        "bob-loop": {
+          "seconds": 54430.14500000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 111
+        }
+      },
+      "saves": {
+        ".ts": 261,
+        ".json": 2
+      },
+      "updated": {
+        "first": "2025-11-01T12:52:23.958Z",
+        "last": "2025-11-02T03:59:34.183Z"
+      }
+    },
+    {
+      "date": "2025-11-02",
+      "projects": {
+        "bob-loop": {
+          "seconds": 47071.00499999997,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 111
+        }
+      },
+      "saves": {
+        ".ts": 520,
+        ".md": 7,
+        ".json": 10,
+        ".txt": 1
+      },
+      "updated": {
+        "first": "2025-11-02T15:46:57.589Z",
+        "last": "2025-11-03T04:52:41.991Z"
+      }
+    },
+    {
+      "date": "2025-11-03",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 24234.08149999993,
+          "branches": [
+            "main",
+            "toggle_command"
+          ],
+          "tasks": 6,
+          "debugs": 15
+        },
+        "bob-loop": {
+          "seconds": 27068.10649999994,
+          "branches": [
+            "main",
+            "d",
+            "feat/add_cli"
+          ],
+          "tasks": 0,
+          "debugs": 198
+        }
+      },
+      "saves": {
+        ".json": 1,
+        ".ts": 397,
+        ".tsx": 9,
+        ".md": 15,
+        ".txt": 1
+      },
+      "updated": {
+        "first": "2025-11-03T13:14:46.993Z",
+        "last": "2025-11-04T04:34:57.040Z"
+      }
+    },
+    {
+      "date": "2025-11-04",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 22743.01500000009,
+          "branches": [
+            "shao_ibmid_3",
+            "fix/llama_usage",
+            "main"
+          ],
+          "tasks": 9,
+          "debugs": 57
+        },
+        "bob-loop": {
+          "seconds": 20484.0404999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 32,
+          "debugs": 135
+        }
+      },
+      "saves": {
+        ".ts": 170,
+        ".tsx": 1,
+        ".json": 1,
+        "": 5
+      },
+      "updated": {
+        "first": "2025-11-04T13:28:19.102Z",
+        "last": "2025-11-05T04:59:52.684Z"
+      }
+    },
+    {
+      "date": "2025-11-05",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 11505.764000000017,
+          "branches": [
+            "main",
+            "shao_ibmid_3"
+          ],
+          "tasks": 9,
+          "debugs": 34
+        },
+        "bob-loop": {
+          "seconds": 41820.49399999986,
+          "branches": [
+            "main"
+          ],
+          "tasks": 32,
+          "debugs": 359
+        }
+      },
+      "saves": {
+        ".ts": 314,
+        ".json": 9,
+        ".go": 3,
+        ".md": 2,
+        "": 15,
+        ".js": 9,
+        ".tsx": 5
+      },
+      "updated": {
+        "first": "2025-11-05T13:30:49.619Z",
+        "last": "2025-11-06T04:29:33.839Z"
+      }
+    },
+    {
+      "date": "2025-11-06",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 12451.946000000027,
+          "branches": [
+            "shao_ibmid_3"
+          ],
+          "tasks": 6,
+          "debugs": 31
+        },
+        "bob-loop": {
+          "seconds": 48785.5209999997,
+          "branches": [
+            "main",
+            "feature/acp"
+          ],
+          "tasks": 3,
+          "debugs": 132
+        }
+      },
+      "saves": {
+        ".ts": 385,
+        ".md": 9,
+        ".json": 11
+      },
+      "updated": {
+        "first": "2025-11-06T13:30:28.459Z",
+        "last": "2025-11-07T04:59:35.403Z"
+      }
+    },
+    {
+      "date": "2025-11-07",
+      "projects": {
+        "bob-loop": {
+          "seconds": 10854.081000000011,
+          "branches": [
+            "main",
+            "liam/working"
+          ],
+          "tasks": 1,
+          "debugs": 2
+        },
+        "bob-code-next": {
+          "seconds": 47616.70899999979,
+          "branches": [
+            "main",
+            "feature/new_findings_manager"
+          ],
+          "tasks": 6,
+          "debugs": 78
+        }
+      },
+      "saves": {
+        ".ts": 533,
+        "": 1,
+        ".json": 10,
+        ".tsx": 1,
+        ".svg": 69
+      },
+      "updated": {
+        "first": "2025-11-07T13:30:02.856Z",
+        "last": "2025-11-08T04:59:33.282Z"
+      }
+    },
+    {
+      "date": "2025-11-10",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 37273.04200000006,
+          "branches": [
+            "feature/new_findings_manager",
+            "shao_ibmid_3"
+          ],
+          "tasks": 33,
+          "debugs": 224
+        },
+        "bob-loop": {
+          "seconds": 6538.828,
+          "branches": [
+            "main",
+            "feat/harbor"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".tsx": 105,
+        ".ts": 224
+      },
+      "updated": {
+        "first": "2025-11-10T16:52:54.738Z",
+        "last": "2025-11-11T04:49:04.893Z"
+      }
+    },
+    {
+      "date": "2025-11-11",
+      "projects": {
+        "bob-loop": {
+          "seconds": 1442.857,
+          "branches": [
+            "feat/harbor"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 3690.841000000003,
+          "branches": [
+            "feature/new_findings_manager"
+          ],
+          "tasks": 3,
+          "debugs": 18
+        }
+      },
+      "saves": {
+        ".ts": 70
+      },
+      "updated": {
+        "first": "2025-11-11T15:26:02.338Z",
+        "last": "2025-11-11T21:36:40.209Z"
+      }
+    },
+    {
+      "date": "2025-11-12",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 12632.439000000042,
+          "branches": [
+            "feature/new_findings_manager",
+            "main"
+          ],
+          "tasks": 6,
+          "debugs": 112
+        },
+        "bob-loop": {
+          "seconds": 1853.5869999999998,
+          "branches": [
+            "feat/harbor"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 194,
+        ".tsx": 4,
+        ".json": 6,
+        ".js": 8
+      },
+      "updated": {
+        "first": "2025-11-12T14:31:22.060Z",
+        "last": "2025-11-12T18:03:42.236Z"
+      }
+    },
+    {
+      "date": "2025-11-13",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 54680.81600000001,
+          "branches": [
+            "feature/new_findings_manager"
+          ],
+          "tasks": 3,
+          "debugs": 171
+        },
+        "bob-loop": {
+          "seconds": 2177.499,
+          "branches": [
+            "feat/harbor"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 444,
+        ".tsx": 4,
+        ".json": 6
+      },
+      "updated": {
+        "first": "2025-11-13T13:43:43.457Z",
+        "last": "2025-11-14T04:56:45.685Z"
+      }
+    },
+    {
+      "date": "2025-11-14",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 50227.26899999978,
+          "branches": [
+            "feature/new_findings_manager",
+            "main",
+            "testing/simple_nes"
+          ],
+          "tasks": 9,
+          "debugs": 374
+        },
+        "bob-loop": {
+          "seconds": 7881.115000000007,
+          "branches": [
+            "feat/harbor"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 541,
+        ".js": 5,
+        ".md": 18,
+        ".tsx": 12,
+        ".json": 1
+      },
+      "updated": {
+        "first": "2025-11-14T14:04:52.072Z",
+        "last": "2025-11-15T04:59:59.549Z"
+      }
+    },
+    {
+      "date": "2025-11-15",
+      "projects": {
+        "bob-loop": {
+          "seconds": 543.54,
+          "branches": [
+            "feat/harbor"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 5
+      },
+      "updated": {
+        "first": "2025-11-15T05:01:26.040Z",
+        "last": "2025-11-15T05:15:08.696Z"
+      }
+    },
+    {
+      "date": "2025-11-16",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 4292.304000000005,
+          "branches": [
+            "testing/simple_nes"
+          ],
+          "tasks": 9,
+          "debugs": 89
+        },
+        "bob-loop": {
+          "seconds": 1238.1169999999997,
+          "branches": [
+            "feat/harbor"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 73,
+        ".json": 4
+      },
+      "updated": {
+        "first": "2025-11-16T13:49:59.637Z",
+        "last": "2025-11-16T15:01:43.893Z"
+      }
+    },
+    {
+      "date": "2025-11-17",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 55986.55700000017,
+          "branches": [
+            "feature/new_findings_manager",
+            "testing/simple_nes",
+            "feature/mode_tool_registers"
+          ],
+          "tasks": 15,
+          "debugs": 348
+        },
+        "bob-loop": {
+          "seconds": 3747.246000000002,
+          "branches": [
+            "feat/harbor"
+          ],
+          "tasks": 2,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 274,
+        ".tsx": 2,
+        ".js": 2
+      },
+      "updated": {
+        "first": "2025-11-17T13:15:40.654Z",
+        "last": "2025-11-18T04:52:03.844Z"
+      }
+    },
+    {
+      "date": "2025-11-18",
+      "projects": {
+        "bob-loop": {
+          "seconds": 7754.83000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 13353.039000000022,
+          "branches": [
+            "kc-api-logging",
+            "feature/new_findings_manager",
+            "main",
+            "feature/new_sso_flag",
+            "handle-no-env-case"
+          ],
+          "tasks": 21,
+          "debugs": 101
+        }
+      },
+      "saves": {
+        ".json": 4,
+        ".ts": 64,
+        ".tsx": 31,
+        ".mjs": 3,
+        "": 4
+      },
+      "updated": {
+        "first": "2025-11-18T14:35:09.701Z",
+        "last": "2025-11-19T03:48:21.565Z"
+      }
+    },
+    {
+      "date": "2025-11-19",
+      "projects": {
+        "bob-loop": {
+          "seconds": 3519.079000000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 1,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 51129.37399999985,
+          "branches": [
+            "kc-api-logging",
+            "feature/mode_tool_registers",
+            "sz_logout_on_refresh_failed",
+            "feature/new_findings_manager",
+            "feature/workflow_api"
+          ],
+          "tasks": 21,
+          "debugs": 303
+        },
+        "bob-ide": {
+          "seconds": 7223.536000000003,
+          "branches": [
+            "bob/release/1.105.1"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 510,
+        ".json": 3
+      },
+      "updated": {
+        "first": "2025-11-19T14:06:05.889Z",
+        "last": "2025-11-20T04:59:55.596Z"
+      }
+    },
+    {
+      "date": "2025-11-20",
+      "projects": {
+        "bob-loop": {
+          "seconds": 4122.964000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 46486.15299999996,
+          "branches": [
+            "feature/workflow_api"
+          ],
+          "tasks": 6,
+          "debugs": 235
+        },
+        "bob-vscodium": {
+          "seconds": 390.036,
+          "branches": [
+            "remove-walkthroughs-patch"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 188,
+        ".md": 1,
+        ".json": 2,
+        ".tsx": 5
+      },
+      "updated": {
+        "first": "2025-11-20T05:02:40.525Z",
+        "last": "2025-11-21T03:34:11.191Z"
+      }
+    },
+    {
+      "date": "2025-11-21",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 15020.264000000034,
+          "branches": [
+            "feature/new_findings_manager",
+            "main",
+            "fix/log_out_from_effect"
+          ],
+          "tasks": 18,
+          "debugs": 82
+        },
+        "bob-loop": {
+          "seconds": 3225.378000000002,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 95,
+        ".json": 4
+      },
+      "updated": {
+        "first": "2025-11-21T13:40:36.016Z",
+        "last": "2025-11-21T19:05:11.467Z"
+      }
+    },
+    {
+      "date": "2025-11-22",
+      "projects": {
+        "bob-proper": {
+          "seconds": 39307.699000000015,
+          "branches": [
+            "master"
+          ],
+          "tasks": 74,
+          "debugs": 210
+        },
+        "vscode-extension-react-template": {
+          "seconds": 1200.1129999999998,
+          "branches": [
+            "master",
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-loop": {
+          "seconds": 27245.731000000003,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".json": 40,
+        ".ts": 384,
+        ".html": 7,
+        ".tsx": 160,
+        ".md": 11,
+        "": 5,
+        ".css": 5
+      },
+      "updated": {
+        "first": "2025-11-22T17:45:45.772Z",
+        "last": "2025-11-23T04:59:47.817Z"
+      }
+    },
+    {
+      "date": "2025-11-23",
+      "projects": {
+        "bob-proper": {
+          "seconds": 31713.660000000036,
+          "branches": [
+            "main"
+          ],
+          "tasks": 43,
+          "debugs": 122
+        },
+        "bob-loop": {
+          "seconds": 31713.679000000033,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".tsx": 100,
+        ".ts": 137,
+        ".css": 12,
+        ".html": 4,
+        ".json": 6
+      },
+      "updated": {
+        "first": "2025-11-23T05:07:15.987Z",
+        "last": "2025-11-24T04:59:31.725Z"
+      }
+    },
+    {
+      "date": "2025-11-24",
+      "projects": {
+        "bob-proper": {
+          "seconds": 24820.78049999991,
+          "branches": [
+            "main"
+          ],
+          "tasks": 22,
+          "debugs": 63
+        },
+        "bob-loop": {
+          "seconds": 24820.851499999895,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 2597.1910000000025,
+          "branches": [
+            "fix/log_out_from_effect",
+            "main",
+            "feature/sso_login_logging"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 185,
+        ".tsx": 55,
+        ".css": 7,
+        ".json": 6
+      },
+      "updated": {
+        "first": "2025-11-24T13:09:19.661Z",
+        "last": "2025-11-25T04:54:11.118Z"
+      }
+    },
+    {
+      "date": "2025-11-25",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 9330.824500000008,
+          "branches": [
+            "feature/new_findings_manager"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-proper": {
+          "seconds": 21377.31850000001,
+          "branches": [
+            "main"
+          ],
+          "tasks": 28,
+          "debugs": 88
+        },
+        "bob-loop": {
+          "seconds": 21377.350000000017,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 171,
+        ".md": 9,
+        ".tsx": 87,
+        ".css": 7
+      },
+      "updated": {
+        "first": "2025-11-25T13:52:55.310Z",
+        "last": "2025-11-26T04:55:17.707Z"
+      }
+    },
+    {
+      "date": "2025-11-26",
+      "projects": {
+        "bob-loop": {
+          "seconds": 11653.210000000048,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 3300.4050000000007,
+          "branches": [
+            "feature/new_findings_manager"
+          ],
+          "tasks": 3,
+          "debugs": 18
+        },
+        "vscode-db2i": {
+          "seconds": 1710.2339999999997,
+          "branches": [
+            "deletethis"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-proper": {
+          "seconds": 11101.69900000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 20,
+          "debugs": 75
+        }
+      },
+      "saves": {
+        ".json": 6,
+        ".ts": 77,
+        ".tsx": 43,
+        ".css": 16,
+        ".html": 3
+      },
+      "updated": {
+        "first": "2025-11-26T14:07:38.586Z",
+        "last": "2025-11-26T18:59:28.297Z"
+      }
+    },
+    {
+      "date": "2025-12-02",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 42867.151000000034,
+          "branches": [
+            "main"
+          ],
+          "tasks": 18,
+          "debugs": 20
+        }
+      },
+      "saves": {
+        ".ts": 27
+      },
+      "updated": {
+        "first": "2025-12-02T15:16:36.823Z",
+        "last": "2025-12-03T04:59:24.888Z"
+      }
+    },
+    {
+      "date": "2025-12-03",
+      "projects": {
+        "vscode-extension-react-template": {
+          "seconds": 690.0579999999999,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-proper": {
+          "seconds": 1470.4550000000006,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 5,
+        ".tsx": 2
+      },
+      "updated": {
+        "first": "2025-12-03T05:36:31.947Z",
+        "last": "2025-12-03T16:46:33.276Z"
+      }
+    },
+    {
+      "date": "2025-12-04",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 24957.36500000001,
+          "branches": [
+            "feature/new_findings_manager"
+          ],
+          "tasks": 3,
+          "debugs": 21
+        },
+        "bob-loop": {
+          "seconds": 680.435,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 21,
+        ".js": 4,
+        "": 1
+      },
+      "updated": {
+        "first": "2025-12-04T06:33:57.488Z",
+        "last": "2025-12-04T22:34:38.745Z"
+      }
+    },
+    {
+      "date": "2025-12-05",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 1470.155,
+          "branches": [
+            "feature/new_findings_manager",
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 12,
+        ".json": 2
+      },
+      "updated": {
+        "first": "2025-12-05T07:04:15.060Z",
+        "last": "2025-12-05T07:29:40.996Z"
+      }
+    },
+    {
+      "date": "2025-12-06",
+      "projects": {
+        "bob-proper": {
+          "seconds": 36274.57300000005,
+          "branches": [
+            "main"
+          ],
+          "tasks": 55,
+          "debugs": 173
+        },
+        "bob-loop": {
+          "seconds": 36274.61700000004,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 2610.313000000001,
+          "branches": [
+            "feature/access_message"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".tsx": 106,
+        ".ts": 277,
+        ".css": 14,
+        ".md": 3
+      },
+      "updated": {
+        "first": "2025-12-06T17:05:30.882Z",
+        "last": "2025-12-07T04:55:52.412Z"
+      }
+    },
+    {
+      "date": "2025-12-07",
+      "projects": {
+        "bob-proper": {
+          "seconds": 28200.16200000022,
+          "branches": [
+            "main"
+          ],
+          "tasks": 58,
+          "debugs": 192
+        },
+        "bob-loop": {
+          "seconds": 28200.19300000022,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-code-next": {
+          "seconds": 1050.2479999999998,
+          "branches": [
+            "feature/bob_threads"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".css": 5,
+        ".tsx": 35,
+        ".ts": 324,
+        ".json": 55
+      },
+      "updated": {
+        "first": "2025-12-07T16:24:22.186Z",
+        "last": "2025-12-08T01:52:35.522Z"
+      }
+    },
+    {
+      "date": "2025-12-08",
+      "projects": {
+        "bob-proper": {
+          "seconds": 18921.975999999984,
+          "branches": [
+            "main"
+          ],
+          "tasks": 30,
+          "debugs": 118
+        },
+        "bob-code-next": {
+          "seconds": 21435.01750000005,
+          "branches": [
+            "feature/mode_tool_registers",
+            "main"
+          ],
+          "tasks": 6,
+          "debugs": 154
+        },
+        "vscode-extension-react-template": {
+          "seconds": 3589.168000000005,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        }
+      },
+      "saves": {
+        ".ts": 343,
+        ".json": 36,
+        "": 1,
+        ".tsx": 1
+      },
+      "updated": {
+        "first": "2025-12-08T05:46:05.370Z",
+        "last": "2025-12-09T04:59:24.871Z"
+      }
+    },
+    {
+      "date": "2025-12-09",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 54868.385000000075,
+          "branches": [
+            "feature/mode_tool_registers",
+            "kc-dashboard-link"
+          ],
+          "tasks": 9,
+          "debugs": 148
+        }
+      },
+      "saves": {
+        ".ts": 231,
+        ".tsx": 66,
+        ".json": 2
+      },
+      "updated": {
+        "first": "2025-12-09T13:33:56.002Z",
+        "last": "2025-12-10T04:55:08.656Z"
+      }
+    },
+    {
+      "date": "2025-12-10",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 18703.593000000074,
+          "branches": [
+            "main",
+            "feature/true_warning_on_signin_failure",
+            "feature/mode_tool_registers"
+          ],
+          "tasks": 21,
+          "debugs": 89
+        },
+        "bob-proper": {
+          "seconds": 2910.394,
+          "branches": [
+            "main"
+          ],
+          "tasks": 6,
+          "debugs": 17
+        },
+        "bob-loop": {
+          "seconds": 2910.4000000000005,
+          "branches": [
+            "main"
+          ],
+          "tasks": 0,
+          "debugs": 0
+        },
+        "bob-extension-template": {
+          "seconds": 29347.509000000016,
+          "branches": [
+            "master",
+            "main"
+          ],
+          "tasks": 10,
+          "debugs": 25
+        }
+      },
+      "saves": {
+        ".ts": 180,
+        ".json": 14,
+        ".js": 17,
+        "": 2,
+        ".tsx": 3,
+        ".md": 3
+      },
+      "updated": {
+        "first": "2025-12-10T14:00:26.459Z",
+        "last": "2025-12-11T04:59:31.213Z"
+      }
+    },
+    {
+      "date": "2025-12-11",
+      "projects": {
+        "bob-code-next": {
+          "seconds": 22368.8380000001,
+          "branches": [
+            "sz_fix_fim_prompt",
+            "feature/mode_tool_registers",
+            "main",
+            "fix/git_no_found_bug"
+          ],
+          "tasks": 12,
+          "debugs": 101
+        },
+        "bob-extension-template": {
+          "seconds": 1830.235,
+          "branches": [
+            "main"
+          ],
+          "tasks": 4,
+          "debugs": 4
+        }
+      },
+      "saves": {
+        ".json": 3,
+        ".ts": 145,
+        ".js": 5,
+        ".md": 22
+      },
+      "updated": {
+        "first": "2025-12-11T05:05:35.803Z",
+        "last": "2025-12-11T20:51:40.594Z"
+      }
+    }
+  ]
+}
