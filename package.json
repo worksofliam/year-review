@@ -1,0 +1,18 @@
+{
+  "name": "vscode-year-review",
+  "version": "1.0.0",
+  "description": "VS Code Year in Review - Visualize your coding activity from 2025",
+  "main": "process-data.js",
+  "scripts": {
+    "process": "node process-data.js",
+    "serve": "npx http-server -p 8080 -o"
+  },
+  "keywords": [
+    "vscode",
+    "analytics",
+    "year-review",
+    "visualization"
+  ],
+  "author": "",
+  "license": "MIT"
+}

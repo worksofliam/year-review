@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VS Code Year in Review 2025</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading" class="loading">
+    <div class="loading-spinner"></div>
+    <p>Loading your year in review...</p>
+  </div>
+
+  <!-- Main Container -->
+  <div id="app" class="container" style="display: none;">
+    
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <h1 class="title">
+          <span class="emoji">🎯</span>
+          <span class="year">2025</span>
+          Year in Review
+        </h1>
+        <p class="subtitle">Your VS Code Journey</p>
+      </div>
+    </header>
+
+    <!-- Overview Stats -->
+    <section class="overview">
+      <div class="stat-card">
+        <div class="stat-icon">⏱️</div>
+        <div class="stat-content">
+          <div class="stat-value" id="total-hours">0</div>
+          <div class="stat-label">Total Hours</div>
+        </div>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-icon">📅</div>
+        <div class="stat-content">
+          <div class="stat-value" id="total-days">0</div>
+          <div class="stat-label">Active Days</div>
+        </div>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-icon">💾</div>
+        <div class="stat-content">
+          <div class="stat-value" id="total-saves">0</div>
+          <div class="stat-label">File Saves</div>
+        </div>
+      </div>
+      
+      <div class="stat-card">
+        <div class="stat-icon">🐛</div>
+        <div class="stat-content">
+          <div class="stat-value" id="total-debugs">0</div>
+          <div class="stat-label">Debug Sessions</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Project -->
+    <section class="section">
+      <h2 class="section-title">
+        <span class="section-icon">🏆</span>
+        Top Project
+      </h2>
+      <div class="card highlight-card" id="top-project">
+        <div class="project-header">
+          <h3 class="project-name">Loading...</h3>
+          <div class="project-time">0h</div>
+        </div>
+        <div class="project-stats">
+          <div class="project-stat">
+            <span class="stat-label">Debug Sessions</span>
+            <span class="stat-value" id="top-project-debugs">0</span>
+          </div>
+          <div class="project-stat">
+            <span class="stat-label">Branches</span>
+            <span class="stat-value" id="top-project-branches">0</span>
+          </div>
+          <div class="project-stat">
+            <span class="stat-label">Tasks</span>
+            <span class="stat-value" id="top-project-tasks">0</span>
+          </div>
+        </div>
+        <div class="branch-list" id="top-project-branch-list"></div>
+      </div>
+    </section>
+
+    <!-- All Projects -->
+    <section class="section">
+      <h2 class="section-title">
+        <span class="section-icon">📊</span>
+        All Projects
+      </h2>
+      <div class="card">
+        <canvas id="projects-chart"></canvas>
+      </div>
+    </section>
+
+    <!-- Branch Activity -->
+    <section class="section">
+      <h2 class="section-title">
+        <span class="section-icon">🌿</span>
+        Most Active Branches
+        <span class="section-subtitle">(excluding main)</span>
+      </h2>
+      <div class="card">
+        <canvas id="branches-chart"></canvas>
+      </div>
+    </section>
+
+    <!-- Debug Champion -->
+    <section class="section">
+      <h2 class="section-title">
+        <span class="section-icon">🐛</span>
+        Debug Champion
+      </h2>
+      <div class="card highlight-card" id="debug-champion">
+        <div class="champion-content">
+          <h3 class="champion-name">Loading...</h3>
+          <div class="champion-value">0 debug sessions</div>
+          <p class="champion-description">This project needed the most debugging attention this year</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Peak Day -->
+    <section class="section">
+      <h2 class="section-title">
+        <span class="section-icon">⏰</span>
+        Peak Productivity Day
+      </h2>
+      <div class="card highlight-card" id="peak-day">
+        <div class="peak-day-content">
+          <div class="peak-day-date">Loading...</div>
+          <div class="peak-day-time">0h</div>
+          <div class="peak-day-projects">
+            <span class="label">Projects worked on:</span>
+            <div class="project-tags" id="peak-day-projects"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activity Calendar -->
+    <section class="section">
+      <h2 class="section-title">
+        <span class="section-icon">📅</span>
+        Activity Calendar
+      </h2>
+      <div class="card">
+        <div class="calendar-container">
+          <div id="calendar-heatmap" class="calendar-heatmap"></div>
+          <div id="calendar-info" class="calendar-info">
+            <div class="calendar-info-placeholder">
+              <span class="info-icon">👆</span>
+              <p>Click on a day to see details</p>
+            </div>
+            <div id="calendar-info-content" class="calendar-info-content" style="display: none;">
+              <h4 id="info-date" class="info-date"></h4>
+              <div class="info-stats">
+                <div class="info-stat">
+                  <span class="info-label">Time Spent</span>
+                  <span id="info-time" class="info-value">0h</span>
+                </div>
+                <div class="info-stat">
+                  <span class="info-label">Projects</span>
+                  <span id="info-projects" class="info-value">0</span>
+                </div>
+                <div class="info-stat">
+                  <span class="info-label">Debug Sessions</span>
+                  <span id="info-debugs" class="info-value">0</span>
+                </div>
+                <div class="info-stat">
+                  <span class="info-label">File Saves</span>
+                  <span id="info-saves" class="info-value">0</span>
+                </div>
+              </div>
+              <div id="info-project-list" class="info-project-list"></div>
+            </div>
+          </div>
+        </div>
+        <div class="calendar-legend">
+          <span class="legend-label">Less</span>
+          <div class="legend-colors">
+            <div class="legend-color" data-level="0"></div>
+            <div class="legend-color" data-level="1"></div>
+            <div class="legend-color" data-level="2"></div>
+            <div class="legend-color" data-level="3"></div>
+            <div class="legend-color" data-level="4"></div>
+          </div>
+          <span class="legend-label">More</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Generated from VS Code Tracker data</p>
+      <p class="date-range" id="date-range"></p>
+    </footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
