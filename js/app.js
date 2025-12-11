@@ -225,8 +225,14 @@ class App {
     let totalSaves = 0;
     const projects = [];
 
+    // Calculate total time based on first and last activity timestamps
+    if (dayData.updated && dayData.updated.first && dayData.updated.last) {
+      const firstTime = new Date(dayData.updated.first).getTime();
+      const lastTime = new Date(dayData.updated.last).getTime();
+      totalSeconds = (lastTime - firstTime) / 1000;
+    }
+
     Object.entries(dayData.projects).forEach(([name, data]) => {
-      totalSeconds += data.seconds || 0;
       totalDebugs += data.debugs || 0;
       projects.push({
         name,

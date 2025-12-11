@@ -15,9 +15,12 @@ class Analytics {
   getTotalTime() {
     let totalSeconds = 0;
     this.days.forEach(day => {
-      Object.values(day.projects).forEach(project => {
-        totalSeconds += project.seconds || 0;
-      });
+      // Calculate time based on first and last activity timestamps
+      if (day.updated && day.updated.first && day.updated.last) {
+        const firstTime = new Date(day.updated.first).getTime();
+        const lastTime = new Date(day.updated.last).getTime();
+        totalSeconds += (lastTime - firstTime) / 1000;
+      }
     });
     return {
       seconds: totalSeconds,
@@ -187,8 +190,14 @@ class Analytics {
       let totalSeconds = 0;
       const projectList = [];
       
+      // Calculate time based on first and last activity timestamps
+      if (day.updated && day.updated.first && day.updated.last) {
+        const firstTime = new Date(day.updated.first).getTime();
+        const lastTime = new Date(day.updated.last).getTime();
+        totalSeconds = (lastTime - firstTime) / 1000;
+      }
+      
       Object.entries(day.projects).forEach(([name, data]) => {
-        totalSeconds += data.seconds || 0;
         projectList.push(name);
       });
 
@@ -211,10 +220,14 @@ class Analytics {
    */
   getCalendarData() {
     return this.days.map(day => {
+      // Calculate time based on first and last activity timestamps
       let totalSeconds = 0;
-      Object.values(day.projects).forEach(project => {
-        totalSeconds += project.seconds || 0;
-      });
+      
+      if (day.updated && day.updated.first && day.updated.last) {
+        const firstTime = new Date(day.updated.first).getTime();
+        const lastTime = new Date(day.updated.last).getTime();
+        totalSeconds = (lastTime - firstTime) / 1000; // Convert ms to seconds
+      }
 
       return {
         date: day.date,
